@@ -1,0 +1,2077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinGrow — Executive Glass Design System</title>
+  <style>
+    /* =========================================================================
+       FINGROW EXECUTIVE GLASS DESIGN SYSTEM
+       Palette Derivation (User Reference):
+         • #6D8196 : Slate Blue (Muted structural lines, metadata, secondary pills)
+         • #ADD8E6 : Powder Blue (Soft Ice ambient caustic lighting, active glows)
+         • #FFFAFA : Snow White (Pristine alabaster canvas & glass card fill)
+         • #000080 : Deep Navy Blue (Sovereign brand anchor, high-contrast headings, primary CTAs)
+       ========================================================================= */
+
+    :root {
+      /* Exact Color Swatches */
+      --palette-slate: #6d8196;
+      --palette-powder: #add8e6;
+      --palette-snow: #fffafa;
+      --palette-navy: #000080;
+
+      /* Semantic Theme Variables */
+      --bg-base: #f7f9fc;
+      --bg-canvas-snow: #fffafa;
+
+      /* Liquid Acrylic Glass Surfaces */
+      --glass-surface: rgba(255, 250, 250, 0.78);
+      --glass-surface-elevated: rgba(255, 250, 250, 0.92);
+      --glass-surface-hover: rgba(255, 255, 255, 0.96);
+
+      /* Glass Borders & Specular Hairlines */
+      --border-subtle: rgba(109, 129, 150, 0.22);
+      --border-medium: rgba(109, 129, 150, 0.40);
+      --border-specular: rgba(255, 255, 255, 0.95);
+      --border-glow-powder: rgba(173, 216, 230, 0.85);
+
+      /* Typography Hierarchy */
+      --text-navy: #000080;
+      --text-heading: #0a1128;
+      --text-body: #1e293b;
+      --text-muted: #6d8196;
+      --text-light: #94a3b8;
+
+      /* Shadows & Depths */
+      --shadow-glass:
+        0 8px 32px -4px rgba(0, 0, 128, 0.05),
+        0 2px 8px -2px rgba(109, 129, 150, 0.06),
+        inset 0 1px 1px 0 rgba(255, 255, 255, 0.95),
+        inset 0 -1px 1px 0 rgba(109, 129, 150, 0.08);
+
+      --shadow-glass-hover:
+        0 18px 44px -8px rgba(0, 0, 128, 0.12),
+        0 0 24px -2px rgba(173, 216, 230, 0.55),
+        inset 0 1px 1px 0 rgba(255, 255, 255, 1);
+
+      --shadow-cta:
+        0 8px 24px -4px rgba(0, 0, 128, 0.35),
+        0 2px 6px 0 rgba(0, 0, 128, 0.2),
+        inset 0 1px 1px 0 rgba(173, 216, 230, 0.4);
+
+      /* Radii */
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --radius-xl: 24px;
+      --radius-full: 9999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI Variable Display', 'Segoe UI', system-ui, sans-serif;
+      background-color: var(--bg-base);
+      color: var(--text-body);
+      min-height: 100vh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      position: relative;
+    }
+
+    /* Tabular lining figures for financial metrics */
+    .tabular-num {
+      font-variant-numeric: tabular-nums lining-nums;
+      letter-spacing: -0.025em;
+    }
+
+    /* =========================================================================
+       1. UNIQUE ARCHITECTURAL FROSTED-GLASS CAUSTIC LIGHTING BACKGROUND
+       Comfortable, Minimally Animated (36s Respiration), Zero Glare
+       ========================================================================= */
+    .architectural-background {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+      background: linear-gradient(145deg, #fffafa 0%, #f4f7fb 55%, #eef3f9 100%);
+    }
+
+    /* Angular Skylight Prism Caustic (Top-Right to Center) */
+    .caustic-skylight-ray {
+      position: absolute;
+      top: -220px;
+      right: -140px;
+      width: 950px;
+      height: 950px;
+      background: radial-gradient(
+        ellipse at center,
+        rgba(173, 216, 230, 0.38) 0%,
+        rgba(173, 216, 230, 0.16) 42%,
+        rgba(109, 129, 150, 0.05) 68%,
+        transparent 78%
+      );
+      filter: blur(110px);
+      will-change: transform, opacity;
+      animation: causticSkylightBreathe 36s ease-in-out infinite alternate;
+    }
+
+    /* Midfield Ambient Soft Ice Glow (Center-Left) */
+    .caustic-midfield-glow {
+      position: absolute;
+      top: 28%;
+      left: 15%;
+      width: 720px;
+      height: 620px;
+      background: radial-gradient(
+        circle,
+        rgba(173, 216, 230, 0.24) 0%,
+        rgba(109, 129, 150, 0.08) 50%,
+        transparent 72%
+      );
+      filter: blur(120px);
+      will-change: transform, opacity;
+      animation: causticMidfieldDrift 42s ease-in-out infinite alternate-reverse;
+    }
+
+    /* Deep Navy Stabilizing Foundation Anchor (Bottom-Right) */
+    .caustic-navy-anchor {
+      position: absolute;
+      bottom: -180px;
+      right: 10%;
+      width: 800px;
+      height: 600px;
+      background: radial-gradient(
+        ellipse at bottom,
+        rgba(0, 0, 128, 0.07) 0%,
+        rgba(109, 129, 150, 0.04) 55%,
+        transparent 75%
+      );
+      filter: blur(130px);
+      will-change: transform, opacity;
+      animation: causticNavyAnchorPulse 32s ease-in-out infinite alternate;
+    }
+
+    /* Micro-Glass Prismatic Grid Overlay */
+    .frosted-glass-grid {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(109, 129, 150, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(173, 216, 230, 0.05) 1px, transparent 1px);
+      background-size: 38px 38px;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.85;
+      mask-image: radial-gradient(circle at 60% 40%, black 40%, transparent 90%);
+      -webkit-mask-image: radial-gradient(circle at 60% 40%, black 40%, transparent 90%);
+    }
+
+    /* Delicate Prismatic Specular Sheen (Horizontal slow ambient scan) */
+    .frosted-glass-sheen {
+      position: fixed;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(
+        ellipse at 50% 20%,
+        rgba(255, 255, 255, 0.35) 0%,
+        rgba(173, 216, 230, 0.08) 25%,
+        transparent 60%
+      );
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.6;
+      animation: glassSheenGlide 48s ease-in-out infinite alternate;
+    }
+
+    @keyframes causticSkylightBreathe {
+      0% {
+        transform: translate3d(0, 0, 0) scale(1);
+        opacity: 0.82;
+      }
+      50% {
+        transform: translate3d(-35px, 25px, 0) scale(1.06);
+        opacity: 1;
+      }
+      100% {
+        transform: translate3d(-15px, 50px, 0) scale(0.96);
+        opacity: 0.86;
+      }
+    }
+
+    @keyframes causticMidfieldDrift {
+      0% {
+        transform: translate3d(0, 0, 0) scale(0.95);
+        opacity: 0.75;
+      }
+      50% {
+        transform: translate3d(30px, -20px, 0) scale(1.05);
+        opacity: 0.95;
+      }
+      100% {
+        transform: translate3d(15px, -35px, 0) scale(0.98);
+        opacity: 0.8;
+      }
+    }
+
+    @keyframes causticNavyAnchorPulse {
+      0% {
+        transform: translate3d(0, 0, 0) scale(1);
+        opacity: 0.85;
+      }
+      100% {
+        transform: translate3d(-20px, -15px, 0) scale(1.08);
+        opacity: 1;
+      }
+    }
+
+    @keyframes glassSheenGlide {
+      0% { transform: translate3d(0, 0, 0) rotate(0deg); }
+      100% { transform: translate3d(30px, 40px, 0) rotate(1.5deg); }
+    }
+
+    /* =========================================================================
+       2. DESKTOP SHELL & WINDOW TITLEBAR
+       ========================================================================= */
+    .desktop-shell {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .window-titlebar {
+      height: 42px;
+      background: rgba(255, 250, 250, 0.86);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+    }
+
+    .titlebar-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      background: rgba(109, 129, 150, 0.08);
+      border: 1px solid rgba(109, 129, 150, 0.2);
+      border-radius: var(--radius-full);
+    }
+
+    .titlebar-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--palette-navy);
+      box-shadow: 0 0 0 3px rgba(173, 216, 230, 0.7);
+      animation: pulseNavy 3s infinite;
+    }
+
+    @keyframes pulseNavy {
+      0%, 100% { box-shadow: 0 0 0 3px rgba(173, 216, 230, 0.7); }
+      50% { box-shadow: 0 0 0 6px rgba(173, 216, 230, 0.15); }
+    }
+
+    .titlebar-status-text {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--palette-navy);
+      text-transform: uppercase;
+    }
+
+    .titlebar-center {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .titlebar-center strong {
+      color: var(--palette-navy);
+      font-weight: 700;
+    }
+
+    .window-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .win-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      display: grid;
+      place-items: center;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .win-btn:hover {
+      background: rgba(109, 129, 150, 0.15);
+      color: var(--palette-navy);
+    }
+
+    .win-btn.close:hover {
+      background: #dc2626;
+      color: #ffffff;
+    }
+
+    /* =========================================================================
+       3. WORKSPACE LAYOUT (SIDEBAR & MAIN COCKPIT)
+       ========================================================================= */
+    .workspace-layout {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      min-height: calc(100vh - 42px);
+    }
+
+    /* Sidebar */
+    .glass-sidebar {
+      background: rgba(255, 250, 250, 0.82);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border-right: 1px solid var(--border-subtle);
+      padding: 24px 16px 20px;
+      display: flex;
+      flex-direction: column;
+      z-index: 10;
+    }
+
+    .brand-mark-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 0 8px 24px;
+    }
+
+    .brand-logo-mark {
+      width: 32px;
+      height: 28px;
+      display: flex;
+      align-items: flex-end;
+      gap: 3px;
+      transform: skew(-14deg);
+    }
+
+    .brand-logo-mark span {
+      display: block;
+      width: 7px;
+      border-radius: 2px;
+      background: var(--palette-navy);
+      transition: height 0.3s ease;
+    }
+
+    .brand-logo-mark span:nth-child(1) { height: 13px; background: var(--palette-slate); }
+    .brand-logo-mark span:nth-child(2) { height: 26px; background: var(--palette-navy); }
+    .brand-logo-mark span:nth-child(3) { height: 18px; background: var(--palette-powder); }
+
+    .brand-name {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--palette-navy);
+      letter-spacing: -0.035em;
+    }
+
+    /* User Profile Chip */
+    .sidebar-user-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      box-shadow: 0 1px 3px rgba(109, 129, 150, 0.08);
+      margin-bottom: 20px;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sidebar-user-pill:hover {
+      border-color: var(--border-glow-powder);
+      box-shadow: 0 4px 16px -2px rgba(0, 0, 128, 0.08);
+      background: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .user-avatar-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--palette-navy) 0%, #1e3a8a 100%);
+      color: var(--palette-snow);
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      box-shadow: 0 2px 8px rgba(0, 0, 128, 0.25);
+    }
+
+    .user-meta-text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .user-meta-text b {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--palette-navy);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .user-meta-text small {
+      display: block;
+      font-size: 10.5px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Navigation */
+    .nav-group-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--palette-slate);
+      padding: 12px 10px 6px;
+      text-transform: uppercase;
+    }
+
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      list-style: none;
+    }
+
+    .nav-item-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      height: 40px;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-body);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      text-align: left;
+    }
+
+    .nav-item-btn svg {
+      color: var(--palette-slate);
+      transition: all 0.18s ease;
+      flex-shrink: 0;
+    }
+
+    .nav-item-btn:hover {
+      background: rgba(173, 216, 230, 0.22);
+      color: var(--palette-navy);
+      border-color: rgba(173, 216, 230, 0.5);
+    }
+
+    .nav-item-btn:hover svg {
+      color: var(--palette-navy);
+    }
+
+    .nav-item-btn.active {
+      background: #ffffff;
+      color: var(--palette-navy);
+      font-weight: 700;
+      border-color: var(--border-glow-powder);
+      box-shadow:
+        0 4px 14px -2px rgba(0, 0, 128, 0.08),
+        inset 0 1px 1px 0 rgba(255, 255, 255, 1);
+    }
+
+    .nav-item-btn.active svg {
+      color: var(--palette-navy);
+    }
+
+    .nav-badge-pill {
+      margin-left: auto;
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: var(--radius-full);
+      background: rgba(173, 216, 230, 0.4);
+      color: var(--palette-navy);
+      border: 1px solid rgba(173, 216, 230, 0.8);
+      letter-spacing: 0.04em;
+    }
+
+    .sidebar-bottom-seal {
+      margin-top: auto;
+      padding: 14px 12px;
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .seal-header {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--palette-navy);
+    }
+
+    .seal-header svg {
+      color: var(--palette-slate);
+    }
+
+    .seal-description {
+      font-size: 10px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* Main Cockpit Area */
+    .cockpit-main {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Topbar Header */
+    .cockpit-topbar {
+      height: 64px;
+      background: rgba(255, 250, 250, 0.82);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 0 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .search-glass-field {
+      width: 340px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 0 14px;
+      box-shadow: 0 1px 3px rgba(109, 129, 150, 0.06);
+      transition: all 0.2s ease;
+    }
+
+    .search-glass-field:focus-within {
+      background: #ffffff;
+      border-color: var(--border-glow-powder);
+      box-shadow: 0 0 0 3px rgba(173, 216, 230, 0.35);
+    }
+
+    .search-glass-field input {
+      border: none;
+      outline: none;
+      background: transparent;
+      width: 100%;
+      font-size: 13px;
+      color: var(--text-heading);
+    }
+
+    .search-glass-field kbd {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: rgba(109, 129, 150, 0.12);
+      color: var(--palette-slate);
+      border: 1px solid rgba(109, 129, 150, 0.2);
+    }
+
+    .topbar-right-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-secondary-glass {
+      height: 40px;
+      padding: 0 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--palette-navy);
+      font-size: 12.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+      box-shadow: 0 1px 2px rgba(109, 129, 150, 0.06);
+      transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .btn-secondary-glass:hover {
+      background: #ffffff;
+      border-color: var(--border-glow-powder);
+      box-shadow: 0 4px 14px -2px rgba(0, 0, 128, 0.08);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary-navy {
+      height: 40px;
+      padding: 0 20px;
+      border-radius: 10px;
+      border: 1px solid rgba(173, 216, 230, 0.3);
+      background: linear-gradient(135deg, var(--palette-navy) 0%, #001f66 100%);
+      color: var(--palette-snow);
+      font-size: 12.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      box-shadow: var(--shadow-cta);
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .btn-primary-navy:hover {
+      background: linear-gradient(135deg, #001247 0%, #000080 100%);
+      box-shadow: 0 10px 28px -4px rgba(0, 0, 128, 0.45);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary-navy:active,
+    .btn-secondary-glass:active {
+      transform: scale(0.98);
+    }
+
+    .btn-icon-glass {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--palette-slate);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      position: relative;
+    }
+
+    .btn-icon-glass:hover {
+      background: #ffffff;
+      color: var(--palette-navy);
+      border-color: var(--border-glow-powder);
+    }
+
+    .icon-alert-dot {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--palette-navy);
+      box-shadow: 0 0 0 2px #ffffff;
+    }
+
+    /* Scrollable Cockpit Content */
+    .cockpit-scroll {
+      padding: 32px 36px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    /* =========================================================================
+       4. HERO SECTION: EXECUTIVE 4-METRIC WEALTH DECK
+       Balanced, Tabular, High-Hierarchy Frosted Glass Cards
+       ========================================================================= */
+    .cockpit-header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+
+    .greeting-block h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--palette-navy);
+      letter-spacing: -0.035em;
+      line-height: 1.2;
+    }
+
+    .greeting-date-eyebrow {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--palette-slate);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .greeting-date-eyebrow span {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--palette-powder);
+    }
+
+    .greeting-subtitle {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    .executive-metric-deck {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .metric-glass-card {
+      background: var(--glass-surface);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-glass);
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .metric-glass-card:hover {
+      background: var(--glass-surface-hover);
+      border-color: var(--border-glow-powder);
+      box-shadow: var(--shadow-glass-hover);
+      transform: translateY(-2px);
+    }
+
+    .metric-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .metric-label-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      color: var(--palette-slate);
+      text-transform: uppercase;
+    }
+
+    .metric-icon-wrap {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: rgba(173, 216, 230, 0.35);
+      border: 1px solid rgba(173, 216, 230, 0.6);
+      color: var(--palette-navy);
+      display: grid;
+      place-items: center;
+    }
+
+    .metric-hero-amount {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--palette-navy);
+      letter-spacing: -0.03em;
+      margin-bottom: 8px;
+    }
+
+    .metric-footer-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .trend-pill-powder {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      border-radius: var(--radius-full);
+      background: rgba(173, 216, 230, 0.45);
+      border: 1px solid rgba(173, 216, 230, 0.85);
+      color: var(--palette-navy);
+      font-weight: 700;
+      font-size: 10.5px;
+    }
+
+    .trend-pill-powder.positive {
+      color: var(--palette-navy);
+      background: rgba(173, 216, 230, 0.55);
+    }
+
+    .trend-pill-powder.neutral {
+      color: var(--palette-slate);
+      background: rgba(109, 129, 150, 0.15);
+      border-color: rgba(109, 129, 150, 0.3);
+    }
+
+    /* Circular Safe to Spend Gauge inside Card 4 */
+    .metric-glass-card.gauge-card {
+      flex-direction: row;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .mini-gauge-wrap {
+      position: relative;
+      width: 68px;
+      height: 68px;
+      flex-shrink: 0;
+    }
+
+    .mini-gauge-wrap svg {
+      transform: rotate(-90deg);
+    }
+
+    .mini-gauge-center-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--palette-navy);
+    }
+
+    /* =========================================================================
+       5. SECTION 2: EXECUTIVE CAPITAL INTELLIGENCE BRIEFING
+       Sovereign Navy Tinted Frosted Console with Soft Ice Wave
+       ========================================================================= */
+    .capital-intelligence-console {
+      background: linear-gradient(
+        135deg,
+        rgba(0, 0, 128, 0.88) 0%,
+        rgba(0, 18, 71, 0.94) 100%
+      );
+      backdrop-filter: blur(28px);
+      -webkit-backdrop-filter: blur(28px);
+      border: 1px solid rgba(173, 216, 230, 0.35);
+      border-radius: var(--radius-xl);
+      padding: 26px 32px;
+      box-shadow:
+        0 20px 48px -12px rgba(0, 0, 128, 0.35),
+        inset 0 1px 1px 0 rgba(255, 255, 255, 0.35);
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      align-items: center;
+      gap: 32px;
+      color: var(--palette-snow);
+    }
+
+    /* Ambient Wave Ribbon Background */
+    .console-wave-bg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .console-wave-bg svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .console-left-content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .console-eyebrow {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--palette-powder);
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .console-eyebrow-pill {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--palette-powder);
+      box-shadow: 0 0 8px var(--palette-powder);
+    }
+
+    .console-left-content h2 {
+      font-size: 21px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+
+    .console-left-content h2 strong {
+      color: var(--palette-powder);
+      font-weight: 800;
+    }
+
+    .console-left-content p {
+      font-size: 13px;
+      color: rgba(255, 250, 250, 0.85);
+      line-height: 1.55;
+      max-width: 580px;
+    }
+
+    .console-right-content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 14px;
+    }
+
+    .velocity-meter-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(173, 216, 230, 0.25);
+      border-radius: var(--radius-md);
+      padding: 12px 18px;
+      width: 100%;
+      max-width: 320px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .velocity-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--palette-powder);
+    }
+
+    .velocity-track {
+      height: 7px;
+      border-radius: var(--radius-full);
+      background: rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .velocity-fill {
+      width: 65.7%;
+      height: 100%;
+      background: linear-gradient(90deg, var(--palette-slate) 0%, var(--palette-powder) 100%);
+      border-radius: var(--radius-full);
+      box-shadow: 0 0 10px rgba(173, 216, 230, 0.7);
+    }
+
+    .console-action-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      color: var(--palette-navy);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 9px 18px;
+      border-radius: var(--radius-md);
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+      transition: all 0.18s ease;
+      border: none;
+    }
+
+    .console-action-cta:hover {
+      background: var(--palette-powder);
+      color: var(--palette-navy);
+      transform: translateY(-1px);
+    }
+
+    /* =========================================================================
+       6. SECTION 3: CONNECTED PORTFOLIOS & VAULT ACCOUNTS (3 COLUMNS)
+       ========================================================================= */
+    .section-title-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .section-title-bar h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--palette-navy);
+      letter-spacing: -0.02em;
+    }
+
+    .account-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .account-glass-card {
+      background: var(--glass-surface);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-glass);
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 170px;
+    }
+
+    .account-glass-card:hover {
+      background: var(--glass-surface-hover);
+      border-color: var(--border-glow-powder);
+      box-shadow: var(--shadow-glass-hover);
+      transform: translateY(-2px);
+    }
+
+    .account-header-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+
+    .account-title-wrap b {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--palette-navy);
+      letter-spacing: -0.01em;
+    }
+
+    .account-title-wrap small {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .account-badge-tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 3px 8px;
+      border-radius: var(--radius-full);
+      background: rgba(109, 129, 150, 0.12);
+      border: 1px solid rgba(109, 129, 150, 0.25);
+      color: var(--palette-slate);
+      text-transform: uppercase;
+    }
+
+    .account-badge-tag.prime {
+      background: rgba(173, 216, 230, 0.4);
+      border-color: rgba(173, 216, 230, 0.85);
+      color: var(--palette-navy);
+    }
+
+    .account-balance-amount {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--palette-navy);
+      letter-spacing: -0.025em;
+    }
+
+    .account-footer-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid rgba(109, 129, 150, 0.12);
+      padding-top: 10px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================================
+       7. SECTION 4: 2:1 ASYMMETRIC ACTIVITY & COMMITMENTS SPLIT
+       ========================================================================= */
+    .cockpit-split-row {
+      display: grid;
+      grid-template-columns: 1.8fr 1fr;
+      gap: 22px;
+    }
+
+    .activity-ledger-card,
+    .commitments-glass-card {
+      background: var(--glass-surface);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 24px;
+      box-shadow: var(--shadow-glass);
+    }
+
+    .ledger-filter-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .filter-chip-btn {
+      padding: 5px 12px;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(109, 129, 150, 0.2);
+      background: rgba(255, 255, 255, 0.7);
+      color: var(--palette-slate);
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-chip-btn:hover {
+      background: #ffffff;
+      color: var(--palette-navy);
+      border-color: var(--border-glow-powder);
+    }
+
+    .filter-chip-btn.active {
+      background: var(--palette-navy);
+      color: #ffffff;
+      border-color: var(--palette-navy);
+    }
+
+    .transaction-rows-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .transaction-glass-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid rgba(109, 129, 150, 0.15);
+      border-radius: var(--radius-md);
+      transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .transaction-glass-row:hover {
+      background: #ffffff;
+      border-color: var(--border-glow-powder);
+      box-shadow: 0 4px 16px -2px rgba(0, 0, 128, 0.08);
+      transform: translateY(-1px);
+    }
+
+    .tx-left-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .tx-icon-square {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: rgba(173, 216, 230, 0.35);
+      border: 1px solid rgba(173, 216, 230, 0.6);
+      color: var(--palette-navy);
+      display: grid;
+      place-items: center;
+    }
+
+    .tx-meta-info b {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--palette-navy);
+      letter-spacing: -0.01em;
+    }
+
+    .tx-meta-info small {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .tx-amount-block {
+      text-align: right;
+    }
+
+    .tx-amount-block strong {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--palette-navy);
+    }
+
+    .tx-amount-block strong.positive {
+      color: #065f46;
+    }
+
+    .tx-amount-block small {
+      font-size: 10px;
+      color: var(--text-muted);
+    }
+
+    /* Commitments & Bills Column */
+    .bill-commitment-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(109, 129, 150, 0.16);
+      background: rgba(255, 255, 255, 0.7);
+      margin-bottom: 10px;
+      transition: all 0.18s ease;
+    }
+
+    .bill-commitment-row:hover {
+      background: #ffffff;
+      border-color: var(--border-glow-powder);
+      box-shadow: 0 4px 14px -2px rgba(0, 0, 128, 0.06);
+    }
+
+    .bill-info b {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--palette-navy);
+    }
+
+    .bill-info small {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .bill-due-badge {
+      padding: 3px 9px;
+      border-radius: var(--radius-full);
+      background: rgba(173, 216, 230, 0.45);
+      border: 1px solid rgba(173, 216, 230, 0.85);
+      color: var(--palette-navy);
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+
+    .vault-security-status-box {
+      margin-top: 18px;
+      background: rgba(0, 0, 128, 0.05);
+      border: 1px solid rgba(0, 0, 128, 0.15);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .vault-status-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--palette-navy);
+    }
+
+    .vault-status-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--text-muted);
+      padding: 4px 0;
+      border-bottom: 1px solid rgba(109, 129, 150, 0.1);
+    }
+
+    .vault-status-item:last-child {
+      border-bottom: none;
+    }
+
+    .vault-verified-tag {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--palette-navy);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* Modal Sheet */
+    .modal-backdrop-layer {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 128, 0.35);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      z-index: 100;
+      display: none;
+      place-items: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop-layer.active {
+      display: grid;
+    }
+
+    .modal-glass-sheet {
+      width: 100%;
+      max-width: 480px;
+      background: rgba(255, 250, 250, 0.96);
+      backdrop-filter: blur(32px);
+      -webkit-backdrop-filter: blur(32px);
+      border: 1px solid rgba(173, 216, 230, 0.6);
+      border-radius: var(--radius-xl);
+      box-shadow:
+        0 28px 70px -12px rgba(0, 0, 128, 0.35),
+        inset 0 1px 1px 0 #ffffff;
+      padding: 28px;
+      animation: modalSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes modalSlideUp {
+      from { transform: translateY(20px) scale(0.97); opacity: 0; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+
+    .modal-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(109, 129, 150, 0.18);
+    }
+
+    .modal-header-row h3 {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--palette-navy);
+    }
+
+    .modal-close-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.8);
+      color: var(--palette-slate);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .modal-close-btn:hover {
+      background: #dc2626;
+      border-color: #dc2626;
+      color: #ffffff;
+    }
+
+    .modal-form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .form-field-item label {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--palette-slate);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+
+    .form-field-item input,
+    .form-field-item select {
+      width: 100%;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid rgba(109, 129, 150, 0.3);
+      background: #ffffff;
+      padding: 0 14px;
+      font-size: 13px;
+      color: var(--text-heading);
+      outline: none;
+      transition: all 0.18s ease;
+    }
+
+    .form-field-item input:focus,
+    .form-field-item select:focus {
+      border-color: var(--palette-navy);
+      box-shadow: 0 0 0 3px rgba(173, 216, 230, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+
+  <div class="architectural-background" aria-hidden="true">
+    <div class="caustic-skylight-ray"></div>
+    <div class="caustic-midfield-glow"></div>
+    <div class="caustic-navy-anchor"></div>
+    <div class="frosted-glass-grid"></div>
+    <div class="frosted-glass-sheen"></div>
+  </div>
+
+
+  <div class="desktop-shell">
+
+
+    <header class="window-titlebar">
+      <div class="titlebar-status">
+        <span class="titlebar-dot"></span>
+        <span class="titlebar-status-text">VAULTS HARDWARE-LOCKED • AES-256</span>
+      </div>
+
+      <div class="titlebar-center">
+        FinGrow Sovereign Workspace — <strong>Private Wealth Ledger</strong>
+      </div>
+
+      <div class="window-controls">
+        <button class="win-btn" title="Minimize">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/></svg>
+        </button>
+        <button class="win-btn" title="Maximize">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="4" width="16" height="16" rx="2"/></svg>
+        </button>
+        <button class="win-btn close" title="Close">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </header>
+
+
+    <div class="workspace-layout">
+
+
+      <aside class="glass-sidebar">
+        <div class="brand-mark-block">
+          <div class="brand-logo-mark">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <span class="brand-name">FinGrow</span>
+        </div>
+
+        <div class="sidebar-user-pill" id="userPill">
+          <div class="user-avatar-badge">SS</div>
+          <div class="user-meta-text">
+            <b>SSGI Portfolio</b>
+            <small>Sovereign Vault #1</small>
+          </div>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--palette-slate)" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+        </div>
+
+        <div class="nav-group-label">Financial Navigation</div>
+        <ul class="nav-list">
+          <li>
+            <button class="nav-item-btn active" data-tab="overview">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+              <span>Cockpit Overview</span>
+            </button>
+          </li>
+          <li>
+            <button class="nav-item-btn" data-tab="cards">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg>
+              <span>Cards & Commitments</span>
+              <span class="nav-badge-pill">2 DUE</span>
+            </button>
+          </li>
+          <li>
+            <button class="nav-item-btn" data-tab="money">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              <span>Transactions & Cash</span>
+            </button>
+          </li>
+          <li>
+            <button class="nav-item-btn" data-tab="documents">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span>Encrypted Documents</span>
+              <span class="nav-badge-pill">LOCKED</span>
+            </button>
+          </li>
+          <li>
+            <button class="nav-item-btn" data-tab="analytics">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+              <span>Yield & Growth</span>
+            </button>
+          </li>
+        </ul>
+
+        <div class="nav-group-label" style="margin-top: 16px;">Security & System</div>
+        <ul class="nav-list">
+          <li>
+            <button class="nav-item-btn" data-tab="settings">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              <span>Preferences</span>
+            </button>
+          </li>
+        </ul>
+
+        <div class="sidebar-bottom-seal">
+          <div class="seal-header">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>Hardware Enclave</span>
+          </div>
+          <p class="seal-description">All master keys remain in encrypted local IndexedDB storage.</p>
+        </div>
+      </aside>
+
+
+      <main class="cockpit-main">
+
+
+        <div class="cockpit-topbar">
+          <div class="search-glass-field">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--palette-slate)" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" placeholder="Search transactions, accounts, documents..." />
+            <kbd>Ctrl K</kbd>
+          </div>
+
+          <div class="topbar-right-controls">
+            <button class="btn-secondary-glass" id="openAddAccountBtn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5v14"/></svg>
+              <span>New Account</span>
+            </button>
+            <button class="btn-primary-navy" id="openAddTxBtn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>
+              <span>Record Transaction</span>
+              <kbd style="font-size: 9px; padding: 1px 4px; border-radius: 3px; background: rgba(255,255,255,0.2);">N</kbd>
+            </button>
+            <button class="btn-icon-glass" title="Notifications">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+              <span class="icon-alert-dot"></span>
+            </button>
+          </div>
+        </div>
+
+
+        <div class="cockpit-scroll">
+
+
+          <div class="cockpit-header-row">
+            <div class="greeting-block">
+              <p class="greeting-date-eyebrow">
+                <span></span> MONDAY, NOVEMBER 17 • SOVEREIGN PRIVATE DESK
+              </p>
+              <h1>Good morning, SSGI.</h1>
+              <p class="greeting-subtitle">Your liquid wealth and automated allocations are performing in equilibrium today.</p>
+            </div>
+            <div>
+              <div class="trend-pill-powder positive" style="padding: 6px 14px; font-size: 11.5px;">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                <span>+12.4% Capital Expansion MoM</span>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="executive-metric-deck">
+
+
+            <div class="metric-glass-card">
+              <div>
+                <div class="metric-card-top">
+                  <span class="metric-label-eyebrow">Total Net Worth</span>
+                  <div class="metric-icon-wrap">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                  </div>
+                </div>
+                <div class="metric-hero-amount tabular-num">₹ 48,25,920.00</div>
+              </div>
+              <div class="metric-footer-row">
+                <span class="trend-pill-powder positive">+₹ 5,32,000</span>
+                <span>vs last cycle</span>
+              </div>
+            </div>
+
+
+            <div class="metric-glass-card">
+              <div>
+                <div class="metric-card-top">
+                  <span class="metric-label-eyebrow">Monthly Inflow</span>
+                  <div class="metric-icon-wrap">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m17 7-10 10M17 17H7V7"/></svg>
+                  </div>
+                </div>
+                <div class="metric-hero-amount tabular-num">₹ 3,45,000.00</div>
+              </div>
+              <div class="metric-footer-row">
+                <span class="trend-pill-powder positive">100% of Target</span>
+                <span>Salaries & Dividends</span>
+              </div>
+            </div>
+
+
+            <div class="metric-glass-card">
+              <div>
+                <div class="metric-card-top">
+                  <span class="metric-label-eyebrow">Cycle Outflow</span>
+                  <div class="metric-icon-wrap">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 7 10 10M17 7v10H7"/></svg>
+                  </div>
+                </div>
+                <div class="metric-hero-amount tabular-num">₹ 1,18,450.00</div>
+              </div>
+              <div class="metric-footer-row">
+                <span class="trend-pill-powder neutral">34.3% Burn Rate</span>
+                <span>Under ₹ 1.5L cap</span>
+              </div>
+            </div>
+
+
+            <div class="metric-glass-card gauge-card">
+              <div class="mini-gauge-wrap">
+                <svg width="68" height="68" viewBox="0 0 68 68">
+                  <circle cx="34" cy="34" r="28" fill="none" stroke="rgba(109, 129, 150, 0.2)" stroke-width="5" />
+                  <circle cx="34" cy="34" r="28" fill="none" stroke="var(--palette-navy)" stroke-width="5.5" stroke-dasharray="175.9" stroke-dashoffset="60" stroke-linecap="round" />
+                  <circle cx="34" cy="34" r="28" fill="none" stroke="var(--palette-powder)" stroke-width="6" stroke-dasharray="175.9" stroke-dashoffset="135" stroke-linecap="round" />
+                </svg>
+                <div class="mini-gauge-center-text tabular-num">66%</div>
+              </div>
+              <div>
+                <span class="metric-label-eyebrow" style="display: block; margin-bottom: 4px;">Safe To Spend</span>
+                <div class="metric-hero-amount tabular-num" style="font-size: 19px; margin-bottom: 2px;">₹ 2,26,550.00</div>
+                <small style="font-size: 11px; color: var(--text-muted);">Uncommitted Liquidity</small>
+              </div>
+            </div>
+
+          </div>
+
+
+          <section class="capital-intelligence-console">
+            <div class="console-wave-bg">
+              <svg viewBox="0 0 1000 220" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="consoleLightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#add8e6" stop-opacity="0.35" />
+                    <stop offset="50%" stop-color="#6d8196" stop-opacity="0.15" />
+                    <stop offset="100%" stop-color="#add8e6" stop-opacity="0.03" />
+                  </linearGradient>
+                </defs>
+                <path d="M-50 200 C 240 180, 340 70, 580 110 C 800 150, 890 50, 1100 25 L 1100 220 L -50 220 Z" fill="url(#consoleLightGrad)" />
+                <path d="M-50 150 C 250 180, 360 55, 620 120 C 850 185, 920 40, 1100 15" fill="none" stroke="rgba(173, 216, 230, 0.45)" stroke-width="2.5" />
+              </svg>
+            </div>
+
+            <div class="console-left-content">
+              <div class="console-eyebrow">
+                <span class="console-eyebrow-pill"></span> CAPITAL EQUILIBRIUM BRIEFING
+              </div>
+              <h2>You are in an <strong>exceptional sovereign liquidity position</strong> this cycle.</h2>
+              <p>Your recorded cash retention is 65.7% above baseline expenses. All recurring bill commitments through December 02 are fully covered in liquid checking.</p>
+            </div>
+
+            <div class="console-right-content">
+              <div class="velocity-meter-card">
+                <div class="velocity-header">
+                  <span>MONTHLY RETENTION EFFICIENCY</span>
+                  <strong class="tabular-num">65.7%</strong>
+                </div>
+                <div class="velocity-track">
+                  <div class="velocity-fill"></div>
+                </div>
+              </div>
+              <button class="console-action-cta">
+                <span>View Wealth Trajectory</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+          </section>
+
+
+          <div>
+            <div class="section-title-bar">
+              <h3>Vault Accounts & Sovereign Portfolios</h3>
+              <span style="font-size: 11.5px; color: var(--palette-slate); font-weight: 600;">3 Connected Institutions</span>
+            </div>
+
+            <div class="account-cards-grid">
+
+              <div class="account-glass-card">
+                <div class="account-header-row">
+                  <div class="account-title-wrap">
+                    <b>HDFC Premier Checking</b>
+                    <small>Primary Operating Desk</small>
+                  </div>
+                  <span class="account-badge-tag prime">Liquid Cash</span>
+                </div>
+                <div class="account-balance-amount tabular-num">₹ 12,40,500.00</div>
+                <div class="account-footer-meta">
+                  <span>Account •• 4912</span>
+                  <span style="color: var(--palette-navy); font-weight: 700;">Synced live</span>
+                </div>
+              </div>
+
+
+              <div class="account-glass-card">
+                <div class="account-header-row">
+                  <div class="account-title-wrap">
+                    <b>Zerodha Equity & Bonds</b>
+                    <small>Long-term Sovereign Assets</small>
+                  </div>
+                  <span class="account-badge-tag prime">+18.2% Unrealized</span>
+                </div>
+                <div class="account-balance-amount tabular-num">₹ 28,15,420.00</div>
+                <div class="account-footer-meta">
+                  <span>Demat •• 8820</span>
+                  <span style="color: var(--palette-navy); font-weight: 700;">64 Holdings</span>
+                </div>
+              </div>
+
+
+              <div class="account-glass-card">
+                <div class="account-header-row">
+                  <div class="account-title-wrap">
+                    <b>ICICI High-Yield Vault</b>
+                    <small>Emergency & Buffer Reserves</small>
+                  </div>
+                  <span class="account-badge-tag">7.4% APY</span>
+                </div>
+                <div class="account-balance-amount tabular-num">₹ 7,70,000.00</div>
+                <div class="account-footer-meta">
+                  <span>Term Deposit •• 1044</span>
+                  <span style="color: var(--palette-slate); font-weight: 600;">Matures Nov 2027</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+            <div class="activity-ledger-card">
+              <div class="section-title-bar" style="margin-bottom: 12px;">
+                <h3>Recent Capital Movements</h3>
+                <span class="tabular-num" style="font-size: 12px; color: var(--palette-slate); font-weight: 600;">Showing 5 verified</span>
+              </div>
+
+              <div class="ledger-filter-row">
+                <button class="filter-chip-btn active" data-filter="all">All Movements</button>
+                <button class="filter-chip-btn" data-filter="income">Inflow</button>
+                <button class="filter-chip-btn" data-filter="investment">Investments</button>
+                <button class="filter-chip-btn" data-filter="expense">Expenses</button>
+              </div>
+
+              <div class="transaction-rows-list" id="transactionList">
+
+                <div class="transaction-glass-row" data-type="income">
+                  <div class="tx-left-block">
+                    <div class="tx-icon-square">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    </div>
+                    <div class="tx-meta-info">
+                      <b>Executive Advisory Retainer</b>
+                      <small>Apex Capital Group • Today, 10:15 AM</small>
+                    </div>
+                  </div>
+                  <div class="tx-amount-block">
+                    <strong class="tabular-num positive">+ ₹ 2,50,000.00</strong>
+                    <small>HDFC Checking</small>
+                  </div>
+                </div>
+
+
+                <div class="transaction-glass-row" data-type="investment">
+                  <div class="tx-left-block">
+                    <div class="tx-icon-square">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                    </div>
+                    <div class="tx-meta-info">
+                      <b>Sovereign Index Fund SIP</b>
+                      <small>Nifty 50 Index Fund • Yesterday</small>
+                    </div>
+                  </div>
+                  <div class="tx-amount-block">
+                    <strong class="tabular-num">− ₹ 50,000.00</strong>
+                    <small>Zerodha Demat</small>
+                  </div>
+                </div>
+
+
+                <div class="transaction-glass-row" data-type="expense">
+                  <div class="tx-left-block">
+                    <div class="tx-icon-square">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                    </div>
+                    <div class="tx-meta-info">
+                      <b>Cloud Cluster & GPU Reserved Nodes</b>
+                      <small>Anthropic / Google Cloud • Nov 15</small>
+                    </div>
+                  </div>
+                  <div class="tx-amount-block">
+                    <strong class="tabular-num">− ₹ 18,450.00</strong>
+                    <small>Axis Magnus Card</small>
+                  </div>
+                </div>
+
+
+                <div class="transaction-glass-row" data-type="income">
+                  <div class="tx-left-block">
+                    <div class="tx-icon-square">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg>
+                    </div>
+                    <div class="tx-meta-info">
+                      <b>Quarterly Sovereign Bond Coupon</b>
+                      <small>RBI 7.26% GS 2033 • Nov 14</small>
+                    </div>
+                  </div>
+                  <div class="tx-amount-block">
+                    <strong class="tabular-num positive">+ ₹ 95,000.00</strong>
+                    <small>ICICI Vault</small>
+                  </div>
+                </div>
+
+
+                <div class="transaction-glass-row" data-type="expense">
+                  <div class="tx-left-block">
+                    <div class="tx-icon-square">
+                      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+                    </div>
+                    <div class="tx-meta-info">
+                      <b>Oberoi Grand Residency</b>
+                      <small>Hospitality & Client Suites • Nov 12</small>
+                    </div>
+                  </div>
+                  <div class="tx-amount-block">
+                    <strong class="tabular-num">− ₹ 38,200.00</strong>
+                    <small>Amex Platinum Card</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="commitments-glass-card">
+              <div class="section-title-bar" style="margin-bottom: 14px;">
+                <h3>Upcoming Commitments</h3>
+                <span class="nav-badge-pill" style="font-size: 10px;">CYCLE NOV-DEC</span>
+              </div>
+
+
+              <div class="bill-commitment-row">
+                <div class="bill-info">
+                  <b>Axis Magnus Credit Card</b>
+                  <small>Due in 7 days (Nov 24)</small>
+                </div>
+                <div style="text-align: right;">
+                  <strong class="tabular-num" style="display: block; font-size: 13.5px; color: var(--palette-navy);">₹ 42,300</strong>
+                  <span class="bill-due-badge">Autopay Ready</span>
+                </div>
+              </div>
+
+
+              <div class="bill-commitment-row">
+                <div class="bill-info">
+                  <b>American Express Platinum</b>
+                  <small>Due in 15 days (Dec 02)</small>
+                </div>
+                <div style="text-align: right;">
+                  <strong class="tabular-num" style="display: block; font-size: 13.5px; color: var(--palette-navy);">₹ 76,150</strong>
+                  <span class="bill-due-badge">Statement Gen</span>
+                </div>
+              </div>
+
+
+              <div class="vault-security-status-box">
+                <div class="vault-status-header">
+                  <span>ENCRYPTED VAULT ARTIFACTS</span>
+                  <span class="tabular-num">3 OF 3 SECURED</span>
+                </div>
+
+                <div class="vault-status-item">
+                  <span>Identity & Passport Documents</span>
+                  <span class="vault-verified-tag">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--palette-navy)" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg>
+                    VERIFIED
+                  </span>
+                </div>
+                <div class="vault-status-item">
+                  <span>Sovereign Tax Filings (AY 2025)</span>
+                  <span class="vault-verified-tag">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--palette-navy)" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg>
+                    ENCRYPTED
+                  </span>
+                </div>
+                <div class="vault-status-item">
+                  <span>Private Wealth Trust Deed</span>
+                  <span class="vault-verified-tag">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--palette-navy)" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg>
+                    SEALED
+                  </span>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+
+  <div class="modal-backdrop-layer" id="addTxModal">
+    <div class="modal-glass-sheet">
+      <div class="modal-header-row">
+        <h3>Record Capital Movement</h3>
+        <button class="modal-close-btn" id="closeModalBtn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="txForm" onsubmit="event.preventDefault(); alert('Transaction Recorded in Local Encrypted Ledger.'); document.getElementById('addTxModal').classList.remove('active');">
+        <div class="modal-form-group">
+          <div class="form-field-item">
+            <label>Movement Type</label>
+            <select>
+              <option value="expense">Expense (Outflow)</option>
+              <option value="income">Income (Inflow)</option>
+              <option value="investment">Investment Allocation</option>
+            </select>
+          </div>
+
+          <div class="form-field-item">
+            <label>Title / Counterparty</label>
+            <input type="text" placeholder="e.g. Apex Advisory, Zerodha SIP..." required />
+          </div>
+
+          <div class="form-field-item">
+            <label>Amount (INR)</label>
+            <input type="number" placeholder="50000" required />
+          </div>
+
+          <div class="form-field-item">
+            <label>Settlement Account</label>
+            <select>
+              <option>HDFC Premier Checking (•• 4912)</option>
+              <option>Zerodha Demat (•• 8820)</option>
+              <option>ICICI High-Yield Vault (•• 1044)</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-primary-navy" style="width: 100%; justify-content: center; height: 44px; margin-top: 10px;">
+            Commit to Local Ledger
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <script>
+    // Tab switching in sidebar
+    const navButtons = document.querySelectorAll('.nav-item-btn');
+    navButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        navButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+
+    // Transaction filter chips
+    const filterButtons = document.querySelectorAll('.filter-chip-btn');
+    const txRows = document.querySelectorAll('.transaction-glass-row');
+    filterButtons.forEach(chip => {
+      chip.addEventListener('click', () => {
+        filterButtons.forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        const filter = chip.getAttribute('data-filter');
+
+        txRows.forEach(row => {
+          if (filter === 'all' || row.getAttribute('data-type') === filter) {
+            row.style.display = 'flex';
+          } else {
+            row.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Modal Sheet Handlers
+    const modal = document.getElementById('addTxModal');
+    const openTxBtn = document.getElementById('openAddTxBtn');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+
+    openTxBtn.addEventListener('click', () => modal.classList.add('active'));
+    closeModalBtn.addEventListener('click', () => modal.classList.remove('active'));
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.classList.remove('active');
+    });
+
+    // Keyboard shortcut 'N' for Add Transaction
+    window.addEventListener('keydown', (e) => {
+      if (e.key.toLowerCase() === 'n' && !['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
+        e.preventDefault();
+        modal.classList.add('active');
+      }
+      if (e.key === 'Escape' && modal.classList.contains('active')) {
+        modal.classList.remove('active');
+      }
+    });
+  </script>
+</body>
+</html>

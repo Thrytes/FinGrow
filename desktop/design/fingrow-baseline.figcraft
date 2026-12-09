@@ -1,0 +1,249 @@
+{
+  "$schema": "https://artcraft.dev/schemas/figcraft-v2.json",
+  "document": {
+    "id": "doc-fingrow-baseline-001",
+    "name": "FinGrow Baseline UI Architecture",
+    "version": "2.1.0",
+    "lastModified": "2026-11-16T23:05:00Z",
+    "description": "Exact fidelity structural reconstruction of existing FinGrow React/Tauri application before redesign.",
+    "tokens": {
+      "colors": {
+        "primary": "#1769e0",
+        "primaryDark": "#12304f",
+        "background": "#f2f6fb",
+        "surface": "#ffffff",
+        "border": "#e3e9f1",
+        "textMain": "#142d4b",
+        "textMuted": "#738196",
+        "success": "#15966d",
+        "danger": "#e11d48",
+        "warning": "#f59e0b"
+      },
+      "typography": {
+        "fontFamily": "Segoe UI Variable, system-ui, sans-serif",
+        "display": { "fontSize": 28, "fontWeight": 700, "lineHeight": 1.2 },
+        "heading1": { "fontSize": 20, "fontWeight": 700, "lineHeight": 1.3 },
+        "heading2": { "fontSize": 16, "fontWeight": 600, "lineHeight": 1.4 },
+        "body": { "fontSize": 13, "fontWeight": 500, "lineHeight": 1.5 },
+        "caption": { "fontSize": 11, "fontWeight": 500, "lineHeight": 1.4 }
+      }
+    },
+    "components": [
+      {
+        "id": "comp-windowbar",
+        "name": "Component/WindowBar",
+        "type": "FRAME",
+        "layout": "HORIZONTAL",
+        "width": 1280,
+        "height": 38,
+        "padding": [0, 16],
+        "alignment": "SPACE_BETWEEN",
+        "fills": [{ "type": "SOLID", "color": "#ffffff" }],
+        "strokes": [{ "type": "SOLID", "color": "#e3e9f1", "width": 1, "side": "BOTTOM" }],
+        "children": [
+          {
+            "id": "node-wb-left",
+            "name": "WindowControls_Left",
+            "type": "FRAME",
+            "layout": "HORIZONTAL",
+            "gap": 8,
+            "children": [
+              { "type": "ELLIPSE", "name": "StatusDot_Encrypted", "width": 8, "height": 8, "fills": [{ "type": "SOLID", "color": "#10b981" }] },
+              { "type": "TEXT", "name": "StatusText", "characters": "FinGrow Local Vault — AES-256-GCM Encrypted", "fontSize": 11, "color": "#738196" }
+            ]
+          },
+          {
+            "id": "node-wb-right",
+            "name": "WindowButtons",
+            "type": "FRAME",
+            "layout": "HORIZONTAL",
+            "gap": 4,
+            "children": [
+              { "type": "RECTANGLE", "name": "Btn_Minimize", "width": 28, "height": 28, "cornerRadius": 4, "fills": [{ "type": "SOLID", "color": "transparent" }] },
+              { "type": "RECTANGLE", "name": "Btn_Close", "width": 28, "height": 28, "cornerRadius": 4, "fills": [{ "type": "SOLID", "color": "transparent" }] }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "comp-sidebar",
+        "name": "Component/Sidebar",
+        "type": "FRAME",
+        "layout": "VERTICAL",
+        "width": 232,
+        "height": 762,
+        "padding": [20, 16],
+        "fills": [{ "type": "SOLID", "color": "#ffffff" }],
+        "strokes": [{ "type": "SOLID", "color": "#e3e9f1", "width": 1, "side": "RIGHT" }],
+        "children": [
+          {
+            "id": "node-sb-brand",
+            "name": "Brand",
+            "type": "FRAME",
+            "layout": "HORIZONTAL",
+            "gap": 10,
+            "children": [
+              { "type": "RECTANGLE", "name": "BrandMark", "width": 24, "height": 24, "cornerRadius": 6, "fills": [{ "type": "SOLID", "color": "#1769e0" }] },
+              { "type": "TEXT", "name": "BrandTitle", "characters": "FinGrow", "fontSize": 18, "fontWeight": 800, "color": "#142d4b" }
+            ]
+          },
+          {
+            "id": "node-sb-user",
+            "name": "UserCard",
+            "type": "FRAME",
+            "layout": "HORIZONTAL",
+            "padding": [8, 10],
+            "cornerRadius": 10,
+            "fills": [{ "type": "SOLID", "color": "#f8fafc" }],
+            "children": [
+              { "type": "ELLIPSE", "name": "Avatar", "width": 32, "height": 32, "fills": [{ "type": "SOLID", "color": "#dbeafe" }] },
+              {
+                "type": "FRAME",
+                "name": "Info",
+                "layout": "VERTICAL",
+                "children": [
+                  { "type": "TEXT", "name": "UserName", "characters": "Guhanavish", "fontSize": 12, "fontWeight": 700, "color": "#142d4b" },
+                  { "type": "TEXT", "name": "ProfileLabel", "characters": "Personal Workspace", "fontSize": 10, "color": "#738196" }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "node-sb-nav",
+            "name": "NavigationList",
+            "type": "FRAME",
+            "layout": "VERTICAL",
+            "gap": 4,
+            "children": [
+              { "type": "FRAME", "name": "NavItem_Overview_Active", "layout": "HORIZONTAL", "height": 38, "padding": [0, 12], "cornerRadius": 8, "fills": [{ "type": "SOLID", "color": "#edf5ff" }] },
+              { "type": "FRAME", "name": "NavItem_Money", "layout": "HORIZONTAL", "height": 38, "padding": [0, 12], "cornerRadius": 8 },
+              { "type": "FRAME", "name": "NavItem_Cards", "layout": "HORIZONTAL", "height": 38, "padding": [0, 12], "cornerRadius": 8 },
+              { "type": "FRAME", "name": "NavItem_Grow", "layout": "HORIZONTAL", "height": 38, "padding": [0, 12], "cornerRadius": 8 },
+              { "type": "FRAME", "name": "NavItem_Documents", "layout": "HORIZONTAL", "height": 38, "padding": [0, 12], "cornerRadius": 8 },
+              { "type": "FRAME", "name": "NavItem_Insights", "layout": "HORIZONTAL", "height": 38, "padding": [0, 12], "cornerRadius": 8 }
+            ]
+          }
+        ]
+      }
+    ],
+    "artboards": [
+      {
+        "id": "artboard-screen-auth-baseline",
+        "name": "01_Auth_Screen_Baseline",
+        "width": 1280,
+        "height": 800,
+        "fills": [{ "type": "SOLID", "color": "#090d16" }],
+        "children": [
+          { "type": "INSTANCE", "componentId": "comp-windowbar", "name": "TitleBar_Dark" },
+          {
+            "type": "FRAME",
+            "name": "AuthContainer",
+            "layout": "HORIZONTAL",
+            "width": 1280,
+            "height": 762,
+            "children": [
+              {
+                "type": "FRAME",
+                "name": "AuthLeft_Hero",
+                "layout": "VERTICAL",
+                "width": 540,
+                "padding": [60, 48],
+                "fills": [{ "type": "SOLID", "color": "#0f172a" }],
+                "children": [
+                  { "type": "TEXT", "name": "Badge", "characters": "LOCAL-FIRST VAULT", "color": "#60a5fa", "fontSize": 11, "fontWeight": 700 },
+                  { "type": "TEXT", "name": "HeroTitle", "characters": "Your private money workspace.", "color": "#ffffff", "fontSize": 32, "fontWeight": 700 },
+                  { "type": "TEXT", "name": "HeroDesc", "characters": "Client-side encrypted with AES-256-GCM. No cloud sync required.", "color": "#94a3b8", "fontSize": 14 }
+                ]
+              },
+              {
+                "type": "FRAME",
+                "name": "AuthRight_Form",
+                "layout": "VERTICAL",
+                "width": 740,
+                "padding": [80, 60],
+                "alignment": "CENTER",
+                "children": [
+                  { "type": "TEXT", "name": "FormTitle", "characters": "Unlock your vault", "color": "#ffffff", "fontSize": 24, "fontWeight": 700 },
+                  { "type": "TEXT", "name": "FormSub", "characters": "Enter your master password to decrypt local finances.", "color": "#94a3b8", "fontSize": 13 },
+                  { "type": "RECTANGLE", "name": "Input_Password", "width": 420, "height": 46, "cornerRadius": 8, "fills": [{ "type": "SOLID", "color": "#1e293b" }] },
+                  { "type": "RECTANGLE", "name": "Btn_Unlock", "width": 420, "height": 46, "cornerRadius": 8, "fills": [{ "type": "SOLID", "color": "#2563eb" }] }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "artboard-screen-dashboard-baseline",
+        "name": "02_Dashboard_Overview_Baseline",
+        "width": 1280,
+        "height": 800,
+        "fills": [{ "type": "SOLID", "color": "#f2f6fb" }],
+        "children": [
+          { "type": "INSTANCE", "componentId": "comp-windowbar" },
+          {
+            "type": "FRAME",
+            "name": "MainShell",
+            "layout": "HORIZONTAL",
+            "width": 1280,
+            "height": 762,
+            "children": [
+              { "type": "INSTANCE", "componentId": "comp-sidebar" },
+              {
+                "type": "FRAME",
+                "name": "ContentWorkspace",
+                "layout": "VERTICAL",
+                "width": 1048,
+                "padding": [24, 32],
+                "gap": 20,
+                "children": [
+                  {
+                    "type": "FRAME",
+                    "name": "TopBar",
+                    "layout": "HORIZONTAL",
+                    "alignment": "SPACE_BETWEEN",
+                    "children": [
+                      { "type": "TEXT", "name": "SectionTitle", "characters": "Dashboard Overview", "fontSize": 20, "fontWeight": 700 },
+                      { "type": "RECTANGLE", "name": "SearchInput", "width": 260, "height": 36, "cornerRadius": 8 }
+                    ]
+                  },
+                  {
+                    "type": "FRAME",
+                    "name": "FinancialHealthRibbon",
+                    "layout": "HORIZONTAL",
+                    "height": 110,
+                    "cornerRadius": 14,
+                    "padding": 20,
+                    "fills": [{ "type": "SOLID", "color": "#ffffff" }]
+                  },
+                  {
+                    "type": "FRAME",
+                    "name": "MetricsRow",
+                    "layout": "HORIZONTAL",
+                    "gap": 16,
+                    "children": [
+                      { "type": "FRAME", "name": "Card_NetWorth", "width": 240, "height": 130, "cornerRadius": 12, "fills": [{ "type": "SOLID", "color": "#ffffff" }] },
+                      { "type": "FRAME", "name": "Card_MonthlyIncome", "width": 240, "height": 130, "cornerRadius": 12, "fills": [{ "type": "SOLID", "color": "#ffffff" }] },
+                      { "type": "FRAME", "name": "Card_MonthlyExpense", "width": 240, "height": 130, "cornerRadius": 12, "fills": [{ "type": "SOLID", "color": "#ffffff" }] },
+                      { "type": "FRAME", "name": "Card_SavingsRate", "width": 240, "height": 130, "cornerRadius": 12, "fills": [{ "type": "SOLID", "color": "#ffffff" }] }
+                    ]
+                  },
+                  {
+                    "type": "FRAME",
+                    "name": "DashboardLowerGrid",
+                    "layout": "HORIZONTAL",
+                    "gap": 20,
+                    "children": [
+                      { "type": "FRAME", "name": "RecentTransactions", "width": 620, "height": 380, "cornerRadius": 12, "fills": [{ "type": "SOLID", "color": "#ffffff" }] },
+                      { "type": "FRAME", "name": "SpendingBreakdown", "width": 368, "height": 380, "cornerRadius": 12, "fills": [{ "type": "SOLID", "color": "#ffffff" }] }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

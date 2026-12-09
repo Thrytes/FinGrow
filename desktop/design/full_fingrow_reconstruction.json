@@ -1,0 +1,8444 @@
+[
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Screen_01_Dashboard_Overview",
+      "x": 0,
+      "y": 0,
+      "width": 1366,
+      "height": 850,
+      "props": {
+        "fill": "#f8fafc"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "WindowBar",
+      "x": 0,
+      "y": 0,
+      "width": 1366,
+      "height": 40,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "StatusDot",
+      "x": 18,
+      "y": 16,
+      "width": 8,
+      "height": 8,
+      "props": {
+        "fill": "#10b981"
+      },
+      "parent": 3
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "StatusText",
+      "text": "LOCAL ENCRYPTED VAULT \u2022 AES-256-GCM",
+      "x": 34,
+      "y": 13,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 3
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AppTitle",
+      "text": "FinGrow - Private Money Workspace",
+      "x": 560,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 3
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Btn_Min",
+      "x": 1290,
+      "y": 8,
+      "width": 24,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 3
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Btn_Close",
+      "x": 1324,
+      "y": 8,
+      "width": 24,
+      "height": 24,
+      "props": {
+        "fill": "#fee2e2",
+        "cornerRadius": 4
+      },
+      "parent": 3
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Sidebar",
+      "x": 0,
+      "y": 40,
+      "width": 240,
+      "height": 810,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LogoBar1",
+      "x": 20,
+      "y": 26,
+      "width": 6,
+      "height": 12,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 2
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LogoBar2",
+      "x": 28,
+      "y": 20,
+      "width": 6,
+      "height": 18,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 2
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LogoBar3",
+      "x": 36,
+      "y": 23,
+      "width": 6,
+      "height": 15,
+      "props": {
+        "fill": "#60a5fa",
+        "cornerRadius": 2
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "BrandTitle",
+      "text": "FinGrow",
+      "x": 48,
+      "y": 18,
+      "props": {
+        "fontSize": 20,
+        "fill": "#0f172a"
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Badge_Pro",
+      "x": 138,
+      "y": 21,
+      "width": 38,
+      "height": 18,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 4
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Badge_Text",
+      "text": "VAULT",
+      "x": 144,
+      "y": 24,
+      "props": {
+        "fontSize": 9,
+        "fill": "#2563eb"
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "UserCard",
+      "x": 16,
+      "y": 60,
+      "width": 208,
+      "height": 52,
+      "props": {
+        "fill": "#f8fafc",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "Avatar",
+      "x": 10,
+      "y": 9,
+      "width": 34,
+      "height": 34,
+      "props": {
+        "fill": "#3b82f6"
+      },
+      "parent": 16
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Initials",
+      "text": "GH",
+      "x": 20,
+      "y": 18,
+      "props": {
+        "fontSize": 12,
+        "fill": "#ffffff"
+      },
+      "parent": 16
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "UserName",
+      "text": "Guhanavish",
+      "x": 52,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 16
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "WorkspaceName",
+      "text": "Personal Workspace",
+      "x": 52,
+      "y": 27,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 16
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Chevron",
+      "text": "\u25bc",
+      "x": 188,
+      "y": 20,
+      "props": {
+        "fontSize": 8,
+        "fill": "#94a3b8"
+      },
+      "parent": 16
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Overview",
+      "x": 14,
+      "y": 124,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcca",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#2563eb"
+      },
+      "parent": 22
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Overview",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#2563eb"
+      },
+      "parent": 22
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Money",
+      "x": 14,
+      "y": 168,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcb3",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 25
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Money",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 25
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CountBadge",
+      "x": 175,
+      "y": 10,
+      "width": 24,
+      "height": 18,
+      "props": {
+        "fill": "#e2e8f0",
+        "cornerRadius": 99
+      },
+      "parent": 25
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CountText",
+      "text": "42",
+      "x": 180,
+      "y": 13,
+      "props": {
+        "fontSize": 9,
+        "fill": "#475569"
+      },
+      "parent": 25
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Cards & Bills",
+      "x": 14,
+      "y": 212,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83c\udff7\ufe0f",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 30
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Cards & Bills",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 30
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Grow",
+      "x": 14,
+      "y": 256,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcc8",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 33
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Grow",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 33
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Documents",
+      "x": 14,
+      "y": 300,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcc1",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 36
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Documents",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 36
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Insights",
+      "x": 14,
+      "y": 344,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\u2728",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 39
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Insights",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 39
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LocalBadge",
+      "x": 165,
+      "y": 10,
+      "width": 34,
+      "height": 18,
+      "props": {
+        "fill": "#dbeafe",
+        "cornerRadius": 4
+      },
+      "parent": 39
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LocalText",
+      "text": "LOCAL",
+      "x": 169,
+      "y": 13,
+      "props": {
+        "fontSize": 8,
+        "fill": "#1d4ed8"
+      },
+      "parent": 39
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Divider",
+      "x": 16,
+      "y": 710,
+      "width": 208,
+      "height": 1,
+      "props": {
+        "fill": "#e2e8f0"
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Btn_Settings",
+      "x": 14,
+      "y": 720,
+      "width": 212,
+      "height": 36,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "SetIcon",
+      "text": "\u2699\ufe0f",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 45
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "SetText",
+      "text": "Settings",
+      "x": 36,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 45
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Btn_Lock",
+      "x": 14,
+      "y": 760,
+      "width": 212,
+      "height": 36,
+      "props": {
+        "fill": "#fef2f2",
+        "stroke": "#fecaca",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 9
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LockIcon",
+      "text": "\ud83d\udd12",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 48
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LockText",
+      "text": "Lock Workspace",
+      "x": 36,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#dc2626"
+      },
+      "parent": 48
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LockKey",
+      "text": "Alt+L",
+      "x": 172,
+      "y": 12,
+      "props": {
+        "fontSize": 9,
+        "fill": "#ef4444"
+      },
+      "parent": 48
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TopbarArea",
+      "x": 240,
+      "y": 40,
+      "width": 1126,
+      "height": 68,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Eyebrow",
+      "text": "FINANCIAL OVERVIEW",
+      "x": 36,
+      "y": 16,
+      "props": {
+        "fontSize": 10,
+        "fill": "#2563eb"
+      },
+      "parent": 52
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PageTitle",
+      "text": "Overview Dashboard",
+      "x": 36,
+      "y": 32,
+      "props": {
+        "fontSize": 20,
+        "fill": "#0f172a"
+      },
+      "parent": 52
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "SearchBar",
+      "x": 640,
+      "y": 14,
+      "width": 280,
+      "height": 40,
+      "props": {
+        "fill": "#f8fafc",
+        "stroke": "#cbd5e1",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 52
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "SearchIcon",
+      "text": "\ud83d\udd0d",
+      "x": 12,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 55
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "SearchPlaceholder",
+      "text": "Go to a section\u2026",
+      "x": 36,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#94a3b8"
+      },
+      "parent": 55
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "KbdBadge",
+      "x": 228,
+      "y": 10,
+      "width": 42,
+      "height": 20,
+      "props": {
+        "fill": "#e2e8f0",
+        "cornerRadius": 4
+      },
+      "parent": 55
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "KbdText",
+      "text": "Ctrl K",
+      "x": 233,
+      "y": 13,
+      "props": {
+        "fontSize": 9,
+        "fill": "#475569"
+      },
+      "parent": 55
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Btn_Eye",
+      "x": 936,
+      "y": 14,
+      "width": 40,
+      "height": 40,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#cbd5e1",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 52
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "EyeIcon",
+      "text": "\ud83d\udc41\ufe0f",
+      "x": 948,
+      "y": 25,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 52
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Btn_Notif",
+      "x": 986,
+      "y": 14,
+      "width": 40,
+      "height": 40,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#cbd5e1",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 52
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "NotifIcon",
+      "text": "\ud83d\udd14",
+      "x": 998,
+      "y": 25,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 52
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "NotifBadge",
+      "x": 1016,
+      "y": 18,
+      "width": 8,
+      "height": 8,
+      "props": {
+        "fill": "#ef4444"
+      },
+      "parent": 52
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Btn_NewTx",
+      "x": 1038,
+      "y": 14,
+      "width": 140,
+      "height": 40,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 10
+      },
+      "parent": 52
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "NewTxText",
+      "text": "+ New Transaction",
+      "x": 1052,
+      "y": 26,
+      "props": {
+        "fontSize": 11,
+        "fill": "#ffffff"
+      },
+      "parent": 52
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "FinancialHealthHero",
+      "x": 276,
+      "y": 126,
+      "width": 1054,
+      "height": 120,
+      "props": {
+        "fill": "#042f2e",
+        "stroke": "#0d9488",
+        "strokeWeight": 1,
+        "cornerRadius": 16
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "HealthStatusPill",
+      "x": 24,
+      "y": 20,
+      "width": 96,
+      "height": 24,
+      "props": {
+        "fill": "#134e4a",
+        "stroke": "#2dd4bf",
+        "strokeWeight": 1,
+        "cornerRadius": 99
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "HealthStatusText",
+      "text": "\u25cf EXCELLENT",
+      "x": 34,
+      "y": 25,
+      "props": {
+        "fontSize": 10,
+        "fill": "#2dd4bf"
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "HealthHeadline",
+      "text": "Your finances are in top shape",
+      "x": 24,
+      "y": 52,
+      "props": {
+        "fontSize": 18,
+        "fill": "#ffffff"
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "HealthSubline",
+      "text": "Discretionary spend is 14% below target. Runway stands at 6.2 months.",
+      "x": 24,
+      "y": 78,
+      "props": {
+        "fontSize": 12,
+        "fill": "#99f6e4"
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "GaugeCircle",
+      "x": 480,
+      "y": 16,
+      "width": 88,
+      "height": 88,
+      "props": {
+        "stroke": "#2dd4bf",
+        "strokeWeight": 6
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "GaugeScore",
+      "text": "84%",
+      "x": 504,
+      "y": 46,
+      "props": {
+        "fontSize": 18,
+        "fill": "#ffffff"
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "GaugeLabel",
+      "text": "Health Score",
+      "x": 492,
+      "y": 70,
+      "props": {
+        "fontSize": 9,
+        "fill": "#5eead4"
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Check1",
+      "x": 620,
+      "y": 20,
+      "width": 410,
+      "height": 26,
+      "props": {
+        "fill": "#115e59",
+        "cornerRadius": 6
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Check1_Text",
+      "text": "\u2713 All 3 monthly bills and cards scheduled for autopay",
+      "x": 632,
+      "y": 26,
+      "props": {
+        "fontSize": 11,
+        "fill": "#ccfbf1"
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Check2",
+      "x": 620,
+      "y": 52,
+      "width": 410,
+      "height": 26,
+      "props": {
+        "fill": "#115e59",
+        "cornerRadius": 6
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Check2_Text",
+      "text": "\u2713 Emergency fund covers 6+ months of recurring outflows",
+      "x": 632,
+      "y": 58,
+      "props": {
+        "fontSize": 11,
+        "fill": "#ccfbf1"
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Check3",
+      "x": 620,
+      "y": 84,
+      "width": 410,
+      "height": 26,
+      "props": {
+        "fill": "#115e59",
+        "cornerRadius": 6
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Check3_Text",
+      "text": "\u2713 Savings rate currently at 34.7% (Goal: 30%)",
+      "x": 632,
+      "y": 90,
+      "props": {
+        "fontSize": 11,
+        "fill": "#ccfbf1"
+      },
+      "parent": 67
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card_TOTAL NET WORTH",
+      "x": 276,
+      "y": 264,
+      "width": 250,
+      "height": 116,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 14
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Title",
+      "text": "TOTAL NET WORTH",
+      "x": 18,
+      "y": 16,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 81
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Value",
+      "text": "\u20b924,85,420",
+      "x": 18,
+      "y": 38,
+      "props": {
+        "fontSize": 24,
+        "fill": "#0f172a"
+      },
+      "parent": 81
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "TrendPill",
+      "x": 18,
+      "y": 76,
+      "width": 130,
+      "height": 22,
+      "props": {
+        "fill": "#ecfdf5",
+        "cornerRadius": 99
+      },
+      "parent": 81
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TrendText",
+      "text": "+12.4% vs last mo",
+      "x": 26,
+      "y": 80,
+      "props": {
+        "fontSize": 10,
+        "fill": "#059669"
+      },
+      "parent": 81
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card_MONTHLY INFLOW",
+      "x": 544,
+      "y": 264,
+      "width": 250,
+      "height": 116,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 14
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Title",
+      "text": "MONTHLY INFLOW",
+      "x": 18,
+      "y": 16,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 86
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Value",
+      "text": "\u20b91,85,000",
+      "x": 18,
+      "y": 38,
+      "props": {
+        "fontSize": 24,
+        "fill": "#0f172a"
+      },
+      "parent": 86
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "TrendPill",
+      "x": 18,
+      "y": 76,
+      "width": 130,
+      "height": 22,
+      "props": {
+        "fill": "#ecfdf5",
+        "cornerRadius": 99
+      },
+      "parent": 86
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TrendText",
+      "text": "+5.2% vs avg",
+      "x": 26,
+      "y": 80,
+      "props": {
+        "fontSize": 10,
+        "fill": "#059669"
+      },
+      "parent": 86
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card_MONTHLY OUTFLOW",
+      "x": 812,
+      "y": 264,
+      "width": 250,
+      "height": 116,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 14
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Title",
+      "text": "MONTHLY OUTFLOW",
+      "x": 18,
+      "y": 16,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 91
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Value",
+      "text": "\u20b964,280",
+      "x": 18,
+      "y": 38,
+      "props": {
+        "fontSize": 24,
+        "fill": "#0f172a"
+      },
+      "parent": 91
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "TrendPill",
+      "x": 18,
+      "y": 76,
+      "width": 130,
+      "height": 22,
+      "props": {
+        "fill": "#ecfdf5",
+        "cornerRadius": 99
+      },
+      "parent": 91
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TrendText",
+      "text": "-2.1% under budget",
+      "x": 26,
+      "y": 80,
+      "props": {
+        "fontSize": 10,
+        "fill": "#059669"
+      },
+      "parent": 91
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card_SAVINGS RATIO",
+      "x": 1080,
+      "y": 264,
+      "width": 250,
+      "height": 116,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 14
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Title",
+      "text": "SAVINGS RATIO",
+      "x": 18,
+      "y": 16,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 96
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Value",
+      "text": "34.7%",
+      "x": 18,
+      "y": 38,
+      "props": {
+        "fontSize": 24,
+        "fill": "#0f172a"
+      },
+      "parent": 96
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "TrendPill",
+      "x": 18,
+      "y": 76,
+      "width": 130,
+      "height": 22,
+      "props": {
+        "fill": "#eff6ff",
+        "cornerRadius": 99
+      },
+      "parent": 96
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TrendText",
+      "text": "Target: 30.0%",
+      "x": 26,
+      "y": 80,
+      "props": {
+        "fontSize": 10,
+        "fill": "#2563eb"
+      },
+      "parent": 96
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccStripTitle",
+      "text": "ACCOUNTS & BALANCES",
+      "x": 276,
+      "y": 398,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Acc_HDFC Bank Salary",
+      "x": 276,
+      "y": 420,
+      "width": 340,
+      "height": 84,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 12
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccName",
+      "text": "HDFC Bank Salary",
+      "x": 16,
+      "y": 16,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 102
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccNum",
+      "text": "\u2022\u2022\u2022\u2022 4821",
+      "x": 16,
+      "y": 36,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 102
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccBal",
+      "text": "\u20b912,45,200",
+      "x": 16,
+      "y": 54,
+      "props": {
+        "fontSize": 16,
+        "fill": "#0f172a"
+      },
+      "parent": 102
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "AccTag",
+      "x": 260,
+      "y": 14,
+      "width": 64,
+      "height": 20,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 4
+      },
+      "parent": 102
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccTagText",
+      "text": "PRIMARY",
+      "x": 268,
+      "y": 18,
+      "props": {
+        "fontSize": 9,
+        "fill": "#2563eb"
+      },
+      "parent": 102
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Acc_ICICI Wealth Savings",
+      "x": 634,
+      "y": 420,
+      "width": 340,
+      "height": 84,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 12
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccName",
+      "text": "ICICI Wealth Savings",
+      "x": 16,
+      "y": 16,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 108
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccNum",
+      "text": "\u2022\u2022\u2022\u2022 9012",
+      "x": 16,
+      "y": 36,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 108
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccBal",
+      "text": "\u20b98,12,000",
+      "x": 16,
+      "y": 54,
+      "props": {
+        "fontSize": 16,
+        "fill": "#0f172a"
+      },
+      "parent": 108
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "AccTag",
+      "x": 260,
+      "y": 14,
+      "width": 64,
+      "height": 20,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 4
+      },
+      "parent": 108
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccTagText",
+      "text": "SAVINGS",
+      "x": 268,
+      "y": 18,
+      "props": {
+        "fontSize": 9,
+        "fill": "#2563eb"
+      },
+      "parent": 108
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Acc_Zerodha Equity & SIP",
+      "x": 992,
+      "y": 420,
+      "width": 340,
+      "height": 84,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 12
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccName",
+      "text": "Zerodha Equity & SIP",
+      "x": 16,
+      "y": 16,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 114
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccNum",
+      "text": "DEMAT",
+      "x": 16,
+      "y": 36,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 114
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccBal",
+      "text": "\u20b94,28,220",
+      "x": 16,
+      "y": 54,
+      "props": {
+        "fontSize": 16,
+        "fill": "#0f172a"
+      },
+      "parent": 114
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "AccTag",
+      "x": 260,
+      "y": 14,
+      "width": 64,
+      "height": 20,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 4
+      },
+      "parent": 114
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AccTagText",
+      "text": "GROWTH",
+      "x": 268,
+      "y": 18,
+      "props": {
+        "fontSize": 9,
+        "fill": "#2563eb"
+      },
+      "parent": 114
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "RecentTransactionsPanel",
+      "x": 276,
+      "y": 524,
+      "width": 660,
+      "height": 304,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 16
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TxTitle",
+      "text": "Recent Transactions",
+      "x": 20,
+      "y": 18,
+      "props": {
+        "fontSize": 15,
+        "fill": "#0f172a"
+      },
+      "parent": 120
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TxViewAll",
+      "text": "View all 42 >",
+      "x": 560,
+      "y": 20,
+      "props": {
+        "fontSize": 11,
+        "fill": "#2563eb"
+      },
+      "parent": 120
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TxRow",
+      "x": 16,
+      "y": 54,
+      "width": 628,
+      "height": 38,
+      "props": {
+        "fill": "#f8fafc",
+        "cornerRadius": 8
+      },
+      "parent": 120
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\uded2",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 123
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Merchant",
+      "text": "Nature's Basket Supermarket",
+      "x": 38,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 123
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Category",
+      "text": "Groceries \u2022 HDFC Salary",
+      "x": 260,
+      "y": 11,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 123
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "Today, 14:20",
+      "x": 450,
+      "y": 11,
+      "props": {
+        "fontSize": 10,
+        "fill": "#94a3b8"
+      },
+      "parent": 123
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amount",
+      "text": "-\u20b93,450",
+      "x": 550,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#ef4444"
+      },
+      "parent": 123
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TxRow",
+      "x": 16,
+      "y": 96,
+      "width": 628,
+      "height": 38,
+      "props": {
+        "fill": "#f8fafc",
+        "cornerRadius": 8
+      },
+      "parent": 120
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcbc",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 129
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Merchant",
+      "text": "Consulting Payout - TechCorp",
+      "x": 38,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 129
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Category",
+      "text": "Income \u2022 ICICI Wealth",
+      "x": 260,
+      "y": 11,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 129
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "Yesterday",
+      "x": 450,
+      "y": 11,
+      "props": {
+        "fontSize": 10,
+        "fill": "#94a3b8"
+      },
+      "parent": 129
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amount",
+      "text": "+\u20b975,000",
+      "x": 550,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#10b981"
+      },
+      "parent": 129
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TxRow",
+      "x": 16,
+      "y": 138,
+      "width": 628,
+      "height": 38,
+      "props": {
+        "fill": "#f8fafc",
+        "cornerRadius": 8
+      },
+      "parent": 120
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\u26a1",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 135
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Merchant",
+      "text": "Tata Power Utility Bill",
+      "x": 38,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 135
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Category",
+      "text": "Utilities \u2022 HDFC Salary",
+      "x": 260,
+      "y": 11,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 135
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "14 Nov 2026",
+      "x": 450,
+      "y": 11,
+      "props": {
+        "fontSize": 10,
+        "fill": "#94a3b8"
+      },
+      "parent": 135
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amount",
+      "text": "-\u20b92,840",
+      "x": 550,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#ef4444"
+      },
+      "parent": 135
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TxRow",
+      "x": 16,
+      "y": 180,
+      "width": 628,
+      "height": 38,
+      "props": {
+        "fill": "#f8fafc",
+        "cornerRadius": 8
+      },
+      "parent": 120
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\u2615",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 141
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Merchant",
+      "text": "Third Wave Coffee Roasters",
+      "x": 38,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 141
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Category",
+      "text": "Dining \u2022 ICICI Wealth",
+      "x": 260,
+      "y": 11,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 141
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "13 Nov 2026",
+      "x": 450,
+      "y": 11,
+      "props": {
+        "fontSize": 10,
+        "fill": "#94a3b8"
+      },
+      "parent": 141
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amount",
+      "text": "-\u20b9420",
+      "x": 550,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#ef4444"
+      },
+      "parent": 141
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TxRow",
+      "x": 16,
+      "y": 222,
+      "width": 628,
+      "height": 38,
+      "props": {
+        "fill": "#f8fafc",
+        "cornerRadius": 8
+      },
+      "parent": 120
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\u26fd",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 147
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Merchant",
+      "text": "Shell India Fuel Station",
+      "x": 38,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 147
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Category",
+      "text": "Transport \u2022 HDFC Salary",
+      "x": 260,
+      "y": 11,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 147
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "12 Nov 2026",
+      "x": 450,
+      "y": 11,
+      "props": {
+        "fontSize": 10,
+        "fill": "#94a3b8"
+      },
+      "parent": 147
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amount",
+      "text": "-\u20b92,000",
+      "x": 550,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#ef4444"
+      },
+      "parent": 147
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TxRow",
+      "x": 16,
+      "y": 264,
+      "width": 628,
+      "height": 38,
+      "props": {
+        "fill": "#f8fafc",
+        "cornerRadius": 8
+      },
+      "parent": 120
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcc8",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 153
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Merchant",
+      "text": "Monthly Mutual Fund SIP",
+      "x": 38,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 153
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Category",
+      "text": "Investments \u2022 Zerodha",
+      "x": 260,
+      "y": 11,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 153
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "10 Nov 2026",
+      "x": 450,
+      "y": 11,
+      "props": {
+        "fontSize": 10,
+        "fill": "#94a3b8"
+      },
+      "parent": 153
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amount",
+      "text": "-\u20b925,000",
+      "x": 550,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#2563eb"
+      },
+      "parent": 153
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "SpendingDistributionPanel",
+      "x": 956,
+      "y": 524,
+      "width": 374,
+      "height": 304,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 16
+      },
+      "parent": 2
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatTitle",
+      "text": "Monthly Spending Breakdown",
+      "x": 20,
+      "y": 18,
+      "props": {
+        "fontSize": 15,
+        "fill": "#0f172a"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatSub",
+      "text": "November 2026 (Total: \u20b964,280)",
+      "x": 20,
+      "y": 38,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatName",
+      "text": "Housing & Rent",
+      "x": 20,
+      "y": 70,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatAmt",
+      "text": "\u20b924,000",
+      "x": 240,
+      "y": 70,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatPct",
+      "text": "38%",
+      "x": 320,
+      "y": 70,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BarBg",
+      "x": 20,
+      "y": 88,
+      "width": 334,
+      "height": 6,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 3
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BarFill",
+      "x": 20,
+      "y": 88,
+      "width": 126,
+      "height": 6,
+      "props": {
+        "fill": "#3b82f6",
+        "cornerRadius": 3
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatName",
+      "text": "Groceries & Home",
+      "x": 20,
+      "y": 114,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatAmt",
+      "text": "\u20b914,200",
+      "x": 240,
+      "y": 114,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatPct",
+      "text": "22%",
+      "x": 320,
+      "y": 114,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BarBg",
+      "x": 20,
+      "y": 132,
+      "width": 334,
+      "height": 6,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 3
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BarFill",
+      "x": 20,
+      "y": 132,
+      "width": 73,
+      "height": 6,
+      "props": {
+        "fill": "#10b981",
+        "cornerRadius": 3
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatName",
+      "text": "Dining & Social",
+      "x": 20,
+      "y": 158,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatAmt",
+      "text": "\u20b910,500",
+      "x": 240,
+      "y": 158,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatPct",
+      "text": "16%",
+      "x": 320,
+      "y": 158,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BarBg",
+      "x": 20,
+      "y": 176,
+      "width": 334,
+      "height": 6,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 3
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BarFill",
+      "x": 20,
+      "y": 176,
+      "width": 53,
+      "height": 6,
+      "props": {
+        "fill": "#f59e0b",
+        "cornerRadius": 3
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatName",
+      "text": "Transport & Fuel",
+      "x": 20,
+      "y": 202,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatAmt",
+      "text": "\u20b98,900",
+      "x": 240,
+      "y": 202,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatPct",
+      "text": "14%",
+      "x": 320,
+      "y": 202,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BarBg",
+      "x": 20,
+      "y": 220,
+      "width": 334,
+      "height": 6,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 3
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BarFill",
+      "x": 20,
+      "y": 220,
+      "width": 46,
+      "height": 6,
+      "props": {
+        "fill": "#8b5cf6",
+        "cornerRadius": 3
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatName",
+      "text": "Entertainment & Tech",
+      "x": 20,
+      "y": 246,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatAmt",
+      "text": "\u20b96,680",
+      "x": 240,
+      "y": 246,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatPct",
+      "text": "10%",
+      "x": 320,
+      "y": 246,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BarBg",
+      "x": 20,
+      "y": 264,
+      "width": 334,
+      "height": 6,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 3
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BarFill",
+      "x": 20,
+      "y": 264,
+      "width": 33,
+      "height": 6,
+      "props": {
+        "fill": "#ec4899",
+        "cornerRadius": 3
+      },
+      "parent": 159
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Screen_02_Cards_Bills",
+      "x": 1420,
+      "y": 0,
+      "width": 1366,
+      "height": 850,
+      "props": {
+        "fill": "#f8fafc"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "WindowBar",
+      "x": 0,
+      "y": 0,
+      "width": 1366,
+      "height": 40,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 187
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "StatusDot",
+      "x": 18,
+      "y": 16,
+      "width": 8,
+      "height": 8,
+      "props": {
+        "fill": "#10b981"
+      },
+      "parent": 188
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "StatusText",
+      "text": "LOCAL ENCRYPTED VAULT \u2022 AES-256-GCM",
+      "x": 34,
+      "y": 13,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 188
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AppTitle",
+      "text": "FinGrow - Private Money Workspace",
+      "x": 560,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 188
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Btn_Min",
+      "x": 1290,
+      "y": 8,
+      "width": 24,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 188
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Btn_Close",
+      "x": 1324,
+      "y": 8,
+      "width": 24,
+      "height": 24,
+      "props": {
+        "fill": "#fee2e2",
+        "cornerRadius": 4
+      },
+      "parent": 188
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Sidebar",
+      "x": 0,
+      "y": 40,
+      "width": 240,
+      "height": 810,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 187
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LogoBar1",
+      "x": 20,
+      "y": 26,
+      "width": 6,
+      "height": 12,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 2
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LogoBar2",
+      "x": 28,
+      "y": 20,
+      "width": 6,
+      "height": 18,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 2
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LogoBar3",
+      "x": 36,
+      "y": 23,
+      "width": 6,
+      "height": 15,
+      "props": {
+        "fill": "#60a5fa",
+        "cornerRadius": 2
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "BrandTitle",
+      "text": "FinGrow",
+      "x": 48,
+      "y": 18,
+      "props": {
+        "fontSize": 20,
+        "fill": "#0f172a"
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Badge_Pro",
+      "x": 138,
+      "y": 21,
+      "width": 38,
+      "height": 18,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 4
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Badge_Text",
+      "text": "VAULT",
+      "x": 144,
+      "y": 24,
+      "props": {
+        "fontSize": 9,
+        "fill": "#2563eb"
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "UserCard",
+      "x": 16,
+      "y": 60,
+      "width": 208,
+      "height": 52,
+      "props": {
+        "fill": "#f8fafc",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "Avatar",
+      "x": 10,
+      "y": 9,
+      "width": 34,
+      "height": 34,
+      "props": {
+        "fill": "#3b82f6"
+      },
+      "parent": 201
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Initials",
+      "text": "GH",
+      "x": 20,
+      "y": 18,
+      "props": {
+        "fontSize": 12,
+        "fill": "#ffffff"
+      },
+      "parent": 201
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "UserName",
+      "text": "Guhanavish",
+      "x": 52,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 201
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "WorkspaceName",
+      "text": "Personal Workspace",
+      "x": 52,
+      "y": 27,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 201
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Chevron",
+      "text": "\u25bc",
+      "x": 188,
+      "y": 20,
+      "props": {
+        "fontSize": 8,
+        "fill": "#94a3b8"
+      },
+      "parent": 201
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Overview",
+      "x": 14,
+      "y": 124,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcca",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 207
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Overview",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 207
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Money",
+      "x": 14,
+      "y": 168,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcb3",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 210
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Money",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 210
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CountBadge",
+      "x": 175,
+      "y": 10,
+      "width": 24,
+      "height": 18,
+      "props": {
+        "fill": "#e2e8f0",
+        "cornerRadius": 99
+      },
+      "parent": 210
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CountText",
+      "text": "42",
+      "x": 180,
+      "y": 13,
+      "props": {
+        "fontSize": 9,
+        "fill": "#475569"
+      },
+      "parent": 210
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Cards & Bills",
+      "x": 14,
+      "y": 212,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83c\udff7\ufe0f",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#2563eb"
+      },
+      "parent": 215
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Cards & Bills",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#2563eb"
+      },
+      "parent": 215
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Grow",
+      "x": 14,
+      "y": 256,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcc8",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 218
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Grow",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 218
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Documents",
+      "x": 14,
+      "y": 300,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcc1",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 221
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Documents",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 221
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Insights",
+      "x": 14,
+      "y": 344,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\u2728",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 224
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Insights",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 224
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LocalBadge",
+      "x": 165,
+      "y": 10,
+      "width": 34,
+      "height": 18,
+      "props": {
+        "fill": "#dbeafe",
+        "cornerRadius": 4
+      },
+      "parent": 224
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LocalText",
+      "text": "LOCAL",
+      "x": 169,
+      "y": 13,
+      "props": {
+        "fontSize": 8,
+        "fill": "#1d4ed8"
+      },
+      "parent": 224
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Divider",
+      "x": 16,
+      "y": 710,
+      "width": 208,
+      "height": 1,
+      "props": {
+        "fill": "#e2e8f0"
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Btn_Settings",
+      "x": 14,
+      "y": 720,
+      "width": 212,
+      "height": 36,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "SetIcon",
+      "text": "\u2699\ufe0f",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 230
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "SetText",
+      "text": "Settings",
+      "x": 36,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 230
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Btn_Lock",
+      "x": 14,
+      "y": 760,
+      "width": 212,
+      "height": 36,
+      "props": {
+        "fill": "#fef2f2",
+        "stroke": "#fecaca",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 194
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LockIcon",
+      "text": "\ud83d\udd12",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 233
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LockText",
+      "text": "Lock Workspace",
+      "x": 36,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#dc2626"
+      },
+      "parent": 233
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LockKey",
+      "text": "Alt+L",
+      "x": 172,
+      "y": 12,
+      "props": {
+        "fontSize": 9,
+        "fill": "#ef4444"
+      },
+      "parent": 233
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TopbarArea2",
+      "x": 240,
+      "y": 40,
+      "width": 1126,
+      "height": 68,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 187
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Eyebrow2",
+      "text": "CARDS & RECURRING",
+      "x": 36,
+      "y": 16,
+      "props": {
+        "fontSize": 10,
+        "fill": "#2563eb"
+      },
+      "parent": 237
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PageTitle2",
+      "text": "Cards & Subscriptions",
+      "x": 36,
+      "y": 32,
+      "props": {
+        "fontSize": 20,
+        "fill": "#0f172a"
+      },
+      "parent": 237
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card_RegaliaGold",
+      "x": 276,
+      "y": 126,
+      "width": 380,
+      "height": 220,
+      "props": {
+        "fill": "#0f172a",
+        "stroke": "#334155",
+        "strokeWeight": 1,
+        "cornerRadius": 18
+      },
+      "parent": 187
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CardIssuer",
+      "text": "HDFC BANK",
+      "x": 24,
+      "y": 20,
+      "props": {
+        "fontSize": 12,
+        "fill": "#ffffff"
+      },
+      "parent": 240
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CardType",
+      "text": "REGALIA GOLD",
+      "x": 270,
+      "y": 20,
+      "props": {
+        "fontSize": 10,
+        "fill": "#fbbf24"
+      },
+      "parent": 240
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Chip",
+      "x": 24,
+      "y": 60,
+      "width": 44,
+      "height": 32,
+      "props": {
+        "fill": "#d97706",
+        "cornerRadius": 6
+      },
+      "parent": 240
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CardNumber",
+      "text": "\u2022\u2022\u2022\u2022  \u2022\u2022\u2022\u2022  \u2022\u2022\u2022\u2022  4821",
+      "x": 24,
+      "y": 118,
+      "props": {
+        "fontSize": 18,
+        "fill": "#ffffff"
+      },
+      "parent": 240
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CardValid",
+      "text": "VALID THRU 09/28",
+      "x": 24,
+      "y": 154,
+      "props": {
+        "fontSize": 9,
+        "fill": "#94a3b8"
+      },
+      "parent": 240
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "HolderName",
+      "text": "GUHANAVISH",
+      "x": 24,
+      "y": 176,
+      "props": {
+        "fontSize": 13,
+        "fill": "#ffffff"
+      },
+      "parent": 240
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "NetworkLogo",
+      "text": "VISA",
+      "x": 310,
+      "y": 172,
+      "props": {
+        "fontSize": 18,
+        "fill": "#ffffff"
+      },
+      "parent": 240
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Controls_Card1",
+      "x": 680,
+      "y": 126,
+      "width": 650,
+      "height": 220,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 16
+      },
+      "parent": 187
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CtrlTitle",
+      "text": "Card Limits & Controls (Regalia Gold)",
+      "x": 24,
+      "y": 20,
+      "props": {
+        "fontSize": 15,
+        "fill": "#0f172a"
+      },
+      "parent": 248
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LimitLabel",
+      "text": "Current Credit Usage",
+      "x": 24,
+      "y": 52,
+      "props": {
+        "fontSize": 12,
+        "fill": "#64748b"
+      },
+      "parent": 248
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LimitValue",
+      "text": "\u20b91,85,000 / \u20b95,00,000 (37% Used)",
+      "x": 24,
+      "y": 70,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 248
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LimitBg",
+      "x": 24,
+      "y": 94,
+      "width": 602,
+      "height": 8,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 248
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LimitFill",
+      "x": 24,
+      "y": 94,
+      "width": 222,
+      "height": 8,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 4
+      },
+      "parent": 248
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Sw1_Bg",
+      "x": 24,
+      "y": 120,
+      "width": 180,
+      "height": 40,
+      "props": {
+        "fill": "#f8fafc",
+        "stroke": "#cbd5e1",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 248
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Sw1_Text",
+      "text": "Online Transactions",
+      "x": 36,
+      "y": 132,
+      "props": {
+        "fontSize": 11,
+        "fill": "#0f172a"
+      },
+      "parent": 248
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Sw2_Bg",
+      "x": 220,
+      "y": 120,
+      "width": 180,
+      "height": 40,
+      "props": {
+        "fill": "#f8fafc",
+        "stroke": "#cbd5e1",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 248
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Sw2_Text",
+      "text": "International Spend",
+      "x": 232,
+      "y": 132,
+      "props": {
+        "fontSize": 11,
+        "fill": "#0f172a"
+      },
+      "parent": 248
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Sw3_Bg",
+      "x": 416,
+      "y": 120,
+      "width": 210,
+      "height": 40,
+      "props": {
+        "fill": "#fef2f2",
+        "stroke": "#fecaca",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 248
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Sw3_Text",
+      "text": "\ud83d\udd12 Freeze Card Temporarily",
+      "x": 430,
+      "y": 132,
+      "props": {
+        "fontSize": 11,
+        "fill": "#dc2626"
+      },
+      "parent": 248
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "UpcomingSubscriptionsPanel",
+      "x": 276,
+      "y": 370,
+      "width": 1054,
+      "height": 450,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 16
+      },
+      "parent": 187
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "SubTitle",
+      "text": "Recurring Subscriptions & Upcoming Bills",
+      "x": 24,
+      "y": 22,
+      "props": {
+        "fontSize": 16,
+        "fill": "#0f172a"
+      },
+      "parent": 260
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "SubTotal",
+      "text": "4 Subscriptions active (Monthly: \u20b94,747)",
+      "x": 24,
+      "y": 46,
+      "props": {
+        "fontSize": 12,
+        "fill": "#64748b"
+      },
+      "parent": 260
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "BillRow",
+      "x": 24,
+      "y": 80,
+      "width": 1006,
+      "height": 54,
+      "props": {
+        "fill": "#f8fafc",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 260
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83c\udfac",
+      "x": 18,
+      "y": 16,
+      "props": {
+        "fontSize": 16,
+        "fill": "#0f172a"
+      },
+      "parent": 263
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Name",
+      "text": "Netflix Premium 4K",
+      "x": 50,
+      "y": 12,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 263
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Method",
+      "text": "Regalia \u2022 4821",
+      "x": 50,
+      "y": 30,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 263
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Due",
+      "text": "Due in 3 days (19 Nov)",
+      "x": 450,
+      "y": 20,
+      "props": {
+        "fontSize": 12,
+        "fill": "#ef4444"
+      },
+      "parent": 263
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Cost",
+      "text": "\u20b9649 / mo",
+      "x": 750,
+      "y": 18,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 263
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnPay",
+      "x": 890,
+      "y": 10,
+      "width": 96,
+      "height": 34,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 6
+      },
+      "parent": 263
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PayText",
+      "text": "Manage",
+      "x": 916,
+      "y": 20,
+      "props": {
+        "fontSize": 11,
+        "fill": "#ffffff"
+      },
+      "parent": 263
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "BillRow",
+      "x": 24,
+      "y": 146,
+      "width": 1006,
+      "height": 54,
+      "props": {
+        "fill": "#f8fafc",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 260
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\u2601\ufe0f",
+      "x": 18,
+      "y": 16,
+      "props": {
+        "fontSize": 16,
+        "fill": "#0f172a"
+      },
+      "parent": 271
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Name",
+      "text": "AWS Cloud Infrastructure",
+      "x": 50,
+      "y": 12,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 271
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Method",
+      "text": "Sapphiro \u2022 9012",
+      "x": 50,
+      "y": 30,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 271
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Due",
+      "text": "Due in 7 days (23 Nov)",
+      "x": 450,
+      "y": 20,
+      "props": {
+        "fontSize": 12,
+        "fill": "#f59e0b"
+      },
+      "parent": 271
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Cost",
+      "text": "\u20b92,450 / mo",
+      "x": 750,
+      "y": 18,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 271
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnPay",
+      "x": 890,
+      "y": 10,
+      "width": 96,
+      "height": 34,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 6
+      },
+      "parent": 271
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PayText",
+      "text": "Manage",
+      "x": 916,
+      "y": 20,
+      "props": {
+        "fontSize": 11,
+        "fill": "#ffffff"
+      },
+      "parent": 271
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "BillRow",
+      "x": 24,
+      "y": 212,
+      "width": 1006,
+      "height": 54,
+      "props": {
+        "fill": "#f8fafc",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 260
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83c\udfb5",
+      "x": 18,
+      "y": 16,
+      "props": {
+        "fontSize": 16,
+        "fill": "#0f172a"
+      },
+      "parent": 279
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Name",
+      "text": "Spotify Family Plan",
+      "x": 50,
+      "y": 12,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 279
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Method",
+      "text": "Regalia \u2022 4821",
+      "x": 50,
+      "y": 30,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 279
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Due",
+      "text": "Due in 14 days (30 Nov)",
+      "x": 450,
+      "y": 20,
+      "props": {
+        "fontSize": 12,
+        "fill": "#10b981"
+      },
+      "parent": 279
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Cost",
+      "text": "\u20b9179 / mo",
+      "x": 750,
+      "y": 18,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 279
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnPay",
+      "x": 890,
+      "y": 10,
+      "width": 96,
+      "height": 34,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 6
+      },
+      "parent": 279
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PayText",
+      "text": "Manage",
+      "x": 916,
+      "y": 20,
+      "props": {
+        "fontSize": 11,
+        "fill": "#ffffff"
+      },
+      "parent": 279
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "BillRow",
+      "x": 24,
+      "y": 278,
+      "width": 1006,
+      "height": 54,
+      "props": {
+        "fill": "#f8fafc",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 260
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udee1\ufe0f",
+      "x": 18,
+      "y": 16,
+      "props": {
+        "fontSize": 16,
+        "fill": "#0f172a"
+      },
+      "parent": 287
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Name",
+      "text": "Star Health Insurance Premium",
+      "x": 50,
+      "y": 12,
+      "props": {
+        "fontSize": 13,
+        "fill": "#0f172a"
+      },
+      "parent": 287
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Method",
+      "text": "HDFC Salary",
+      "x": 50,
+      "y": 30,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 287
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Due",
+      "text": "Due in 28 days (14 Dec)",
+      "x": 450,
+      "y": 20,
+      "props": {
+        "fontSize": 12,
+        "fill": "#3b82f6"
+      },
+      "parent": 287
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Cost",
+      "text": "\u20b91,469 / mo",
+      "x": 750,
+      "y": 18,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 287
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnPay",
+      "x": 890,
+      "y": 10,
+      "width": 96,
+      "height": 34,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 6
+      },
+      "parent": 287
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PayText",
+      "text": "Manage",
+      "x": 916,
+      "y": 20,
+      "props": {
+        "fontSize": 11,
+        "fill": "#ffffff"
+      },
+      "parent": 287
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Screen_03_Vault_Unlock",
+      "x": 2840,
+      "y": 0,
+      "width": 1280,
+      "height": 800,
+      "props": {
+        "fill": "#070b12"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "WindowBarDark",
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 40,
+      "props": {
+        "fill": "#0f172a",
+        "stroke": "#1e293b",
+        "strokeWeight": 1
+      },
+      "parent": 295
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "DotDark",
+      "x": 18,
+      "y": 16,
+      "width": 8,
+      "height": 8,
+      "props": {
+        "fill": "#10b981"
+      },
+      "parent": 296
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TitleDark",
+      "text": "FinGrow Protected Vault Gate",
+      "x": 36,
+      "y": 12,
+      "props": {
+        "fontSize": 11,
+        "fill": "#94a3b8"
+      },
+      "parent": 296
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CloseDark",
+      "x": 1240,
+      "y": 8,
+      "width": 24,
+      "height": 24,
+      "props": {
+        "fill": "#1e293b",
+        "cornerRadius": 4
+      },
+      "parent": 296
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "AuthGlassCard",
+      "x": 410,
+      "y": 100,
+      "width": 460,
+      "height": 600,
+      "props": {
+        "fill": "#0f172a",
+        "stroke": "#334155",
+        "strokeWeight": 1,
+        "cornerRadius": 24
+      },
+      "parent": 295
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "ShieldGlow",
+      "x": 195,
+      "y": 36,
+      "width": 70,
+      "height": 70,
+      "props": {
+        "fill": "#1e3a8a"
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "ShieldIcon",
+      "text": "\ud83d\udee1\ufe0f",
+      "x": 214,
+      "y": 52,
+      "props": {
+        "fontSize": 28,
+        "fill": "#0f172a"
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AuthTitle",
+      "text": "Unlock your workspace",
+      "x": 110,
+      "y": 124,
+      "props": {
+        "fontSize": 22,
+        "fill": "#ffffff"
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AuthSubtitle",
+      "text": "Client-side encrypted with AES-256-GCM",
+      "x": 100,
+      "y": 154,
+      "props": {
+        "fontSize": 12,
+        "fill": "#94a3b8"
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "UserBadge",
+      "x": 80,
+      "y": 186,
+      "width": 300,
+      "height": 44,
+      "props": {
+        "fill": "#1e293b",
+        "stroke": "#334155",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "BadgeAvatar",
+      "x": 12,
+      "y": 10,
+      "width": 24,
+      "height": 24,
+      "props": {
+        "fill": "#3b82f6"
+      },
+      "parent": 305
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "BadgeInitials",
+      "text": "GH",
+      "x": 18,
+      "y": 16,
+      "props": {
+        "fontSize": 10,
+        "fill": "#ffffff"
+      },
+      "parent": 305
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "BadgeEmail",
+      "text": "guhanavish@fingrow.local",
+      "x": 46,
+      "y": 14,
+      "props": {
+        "fontSize": 12,
+        "fill": "#f8fafc"
+      },
+      "parent": 305
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LblPwd",
+      "text": "MASTER PASSWORD",
+      "x": 80,
+      "y": 252,
+      "props": {
+        "fontSize": 10,
+        "fill": "#94a3b8"
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "InputPwd",
+      "x": 80,
+      "y": 272,
+      "width": 300,
+      "height": 44,
+      "props": {
+        "fill": "#020617",
+        "stroke": "#475569",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PwdDots",
+      "text": "\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022",
+      "x": 16,
+      "y": 16,
+      "props": {
+        "fontSize": 14,
+        "fill": "#ffffff"
+      },
+      "parent": 310
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PwdEye",
+      "text": "\ud83d\udc41\ufe0f",
+      "x": 268,
+      "y": 14,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 310
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LblOtp",
+      "text": "6-DIGIT RECOVERY PIN / OTP",
+      "x": 80,
+      "y": 334,
+      "props": {
+        "fontSize": 10,
+        "fill": "#94a3b8"
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "OtpBox_1",
+      "x": 80,
+      "y": 354,
+      "width": 42,
+      "height": 48,
+      "props": {
+        "fill": "#020617",
+        "stroke": "#334155",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Digit_1",
+      "text": "4",
+      "x": 16,
+      "y": 14,
+      "props": {
+        "fontSize": 18,
+        "fill": "#ffffff"
+      },
+      "parent": 314
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "OtpBox_2",
+      "x": 132,
+      "y": 354,
+      "width": 42,
+      "height": 48,
+      "props": {
+        "fill": "#020617",
+        "stroke": "#334155",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Digit_2",
+      "text": "8",
+      "x": 16,
+      "y": 14,
+      "props": {
+        "fontSize": 18,
+        "fill": "#ffffff"
+      },
+      "parent": 316
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "OtpBox_3",
+      "x": 184,
+      "y": 354,
+      "width": 42,
+      "height": 48,
+      "props": {
+        "fill": "#020617",
+        "stroke": "#3b82f6",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Digit_3",
+      "text": "2",
+      "x": 16,
+      "y": 14,
+      "props": {
+        "fontSize": 18,
+        "fill": "#ffffff"
+      },
+      "parent": 318
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "OtpBox_4",
+      "x": 236,
+      "y": 354,
+      "width": 42,
+      "height": 48,
+      "props": {
+        "fill": "#020617",
+        "stroke": "#334155",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Digit_4",
+      "text": "\u2022",
+      "x": 16,
+      "y": 14,
+      "props": {
+        "fontSize": 18,
+        "fill": "#64748b"
+      },
+      "parent": 320
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "OtpBox_5",
+      "x": 288,
+      "y": 354,
+      "width": 42,
+      "height": 48,
+      "props": {
+        "fill": "#020617",
+        "stroke": "#334155",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Digit_5",
+      "text": "\u2022",
+      "x": 16,
+      "y": 14,
+      "props": {
+        "fontSize": 18,
+        "fill": "#64748b"
+      },
+      "parent": 322
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "OtpBox_6",
+      "x": 340,
+      "y": 354,
+      "width": 42,
+      "height": 48,
+      "props": {
+        "fill": "#020617",
+        "stroke": "#334155",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Digit_6",
+      "text": "\u2022",
+      "x": 16,
+      "y": 14,
+      "props": {
+        "fontSize": 18,
+        "fill": "#64748b"
+      },
+      "parent": 324
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CheckRemember",
+      "x": 80,
+      "y": 424,
+      "width": 18,
+      "height": 18,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 4
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CheckMark",
+      "text": "\u2713",
+      "x": 84,
+      "y": 426,
+      "props": {
+        "fontSize": 12,
+        "fill": "#ffffff"
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "RememberText",
+      "text": "Remember my credentials on this PC",
+      "x": 108,
+      "y": 425,
+      "props": {
+        "fontSize": 11,
+        "fill": "#cbd5e1"
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "BtnUnlock",
+      "x": 80,
+      "y": 464,
+      "width": 300,
+      "height": 46,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 10
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "UnlockText",
+      "text": "Decrypt & Open Vault",
+      "x": 154,
+      "y": 15,
+      "props": {
+        "fontSize": 13,
+        "fill": "#ffffff"
+      },
+      "parent": 329
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TrustBadge",
+      "text": "\ud83d\udd12 100% Offline Zero-Knowledge Storage",
+      "x": 112,
+      "y": 540,
+      "props": {
+        "fontSize": 11,
+        "fill": "#10b981"
+      },
+      "parent": 300
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Screen_04_Money_Transactions",
+      "x": 4140,
+      "y": 0,
+      "width": 1366,
+      "height": 850,
+      "props": {
+        "fill": "#f8fafc"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "WindowBar",
+      "x": 0,
+      "y": 0,
+      "width": 1366,
+      "height": 40,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 332
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "StatusDot",
+      "x": 18,
+      "y": 16,
+      "width": 8,
+      "height": 8,
+      "props": {
+        "fill": "#10b981"
+      },
+      "parent": 333
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "StatusText",
+      "text": "LOCAL ENCRYPTED VAULT \u2022 AES-256-GCM",
+      "x": 34,
+      "y": 13,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 333
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AppTitle",
+      "text": "FinGrow - Private Money Workspace",
+      "x": 560,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 333
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Btn_Min",
+      "x": 1290,
+      "y": 8,
+      "width": 24,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 333
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Btn_Close",
+      "x": 1324,
+      "y": 8,
+      "width": 24,
+      "height": 24,
+      "props": {
+        "fill": "#fee2e2",
+        "cornerRadius": 4
+      },
+      "parent": 333
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Sidebar",
+      "x": 0,
+      "y": 40,
+      "width": 240,
+      "height": 810,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 332
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LogoBar1",
+      "x": 20,
+      "y": 26,
+      "width": 6,
+      "height": 12,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 2
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LogoBar2",
+      "x": 28,
+      "y": 20,
+      "width": 6,
+      "height": 18,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 2
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LogoBar3",
+      "x": 36,
+      "y": 23,
+      "width": 6,
+      "height": 15,
+      "props": {
+        "fill": "#60a5fa",
+        "cornerRadius": 2
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "BrandTitle",
+      "text": "FinGrow",
+      "x": 48,
+      "y": 18,
+      "props": {
+        "fontSize": 20,
+        "fill": "#0f172a"
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Badge_Pro",
+      "x": 138,
+      "y": 21,
+      "width": 38,
+      "height": 18,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 4
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Badge_Text",
+      "text": "VAULT",
+      "x": 144,
+      "y": 24,
+      "props": {
+        "fontSize": 9,
+        "fill": "#2563eb"
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "UserCard",
+      "x": 16,
+      "y": 60,
+      "width": 208,
+      "height": 52,
+      "props": {
+        "fill": "#f8fafc",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "Avatar",
+      "x": 10,
+      "y": 9,
+      "width": 34,
+      "height": 34,
+      "props": {
+        "fill": "#3b82f6"
+      },
+      "parent": 346
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Initials",
+      "text": "GH",
+      "x": 20,
+      "y": 18,
+      "props": {
+        "fontSize": 12,
+        "fill": "#ffffff"
+      },
+      "parent": 346
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "UserName",
+      "text": "Guhanavish",
+      "x": 52,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 346
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "WorkspaceName",
+      "text": "Personal Workspace",
+      "x": 52,
+      "y": 27,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 346
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Chevron",
+      "text": "\u25bc",
+      "x": 188,
+      "y": 20,
+      "props": {
+        "fontSize": 8,
+        "fill": "#94a3b8"
+      },
+      "parent": 346
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Overview",
+      "x": 14,
+      "y": 124,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcca",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 352
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Overview",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 352
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Money",
+      "x": 14,
+      "y": 168,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcb3",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#2563eb"
+      },
+      "parent": 355
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Money",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#2563eb"
+      },
+      "parent": 355
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CountBadge",
+      "x": 175,
+      "y": 10,
+      "width": 24,
+      "height": 18,
+      "props": {
+        "fill": "#e2e8f0",
+        "cornerRadius": 99
+      },
+      "parent": 355
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CountText",
+      "text": "42",
+      "x": 180,
+      "y": 13,
+      "props": {
+        "fontSize": 9,
+        "fill": "#475569"
+      },
+      "parent": 355
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Cards & Bills",
+      "x": 14,
+      "y": 212,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83c\udff7\ufe0f",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 360
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Cards & Bills",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 360
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Grow",
+      "x": 14,
+      "y": 256,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcc8",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 363
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Grow",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 363
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Documents",
+      "x": 14,
+      "y": 300,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcc1",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 366
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Documents",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 366
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Insights",
+      "x": 14,
+      "y": 344,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\u2728",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 369
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Insights",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 369
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LocalBadge",
+      "x": 165,
+      "y": 10,
+      "width": 34,
+      "height": 18,
+      "props": {
+        "fill": "#dbeafe",
+        "cornerRadius": 4
+      },
+      "parent": 369
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LocalText",
+      "text": "LOCAL",
+      "x": 169,
+      "y": 13,
+      "props": {
+        "fontSize": 8,
+        "fill": "#1d4ed8"
+      },
+      "parent": 369
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Divider",
+      "x": 16,
+      "y": 710,
+      "width": 208,
+      "height": 1,
+      "props": {
+        "fill": "#e2e8f0"
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Btn_Settings",
+      "x": 14,
+      "y": 720,
+      "width": 212,
+      "height": 36,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "SetIcon",
+      "text": "\u2699\ufe0f",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 375
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "SetText",
+      "text": "Settings",
+      "x": 36,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 375
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Btn_Lock",
+      "x": 14,
+      "y": 760,
+      "width": 212,
+      "height": 36,
+      "props": {
+        "fill": "#fef2f2",
+        "stroke": "#fecaca",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 339
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LockIcon",
+      "text": "\ud83d\udd12",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 378
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LockText",
+      "text": "Lock Workspace",
+      "x": 36,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#dc2626"
+      },
+      "parent": 378
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LockKey",
+      "text": "Alt+L",
+      "x": 172,
+      "y": 12,
+      "props": {
+        "fontSize": 9,
+        "fill": "#ef4444"
+      },
+      "parent": 378
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TopbarArea4",
+      "x": 240,
+      "y": 40,
+      "width": 1126,
+      "height": 68,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 332
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Eyebrow4",
+      "text": "LEDGER & ACCOUNTS",
+      "x": 36,
+      "y": 16,
+      "props": {
+        "fontSize": 10,
+        "fill": "#2563eb"
+      },
+      "parent": 382
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PageTitle4",
+      "text": "Money & All Transactions",
+      "x": 36,
+      "y": 32,
+      "props": {
+        "fontSize": 20,
+        "fill": "#0f172a"
+      },
+      "parent": 382
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnExportCsv",
+      "x": 840,
+      "y": 14,
+      "width": 110,
+      "height": 40,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#cbd5e1",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 382
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "ExportCsvText",
+      "text": "\u2b07 Export CSV",
+      "x": 854,
+      "y": 26,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 382
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnAddAcc",
+      "x": 960,
+      "y": 14,
+      "width": 110,
+      "height": 40,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#cbd5e1",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 382
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AddAccText",
+      "text": "+ Add Account",
+      "x": 972,
+      "y": 26,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 382
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnAddTx",
+      "x": 1080,
+      "y": 14,
+      "width": 100,
+      "height": 40,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 10
+      },
+      "parent": 382
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AddTxText",
+      "text": "+ Record",
+      "x": 1104,
+      "y": 26,
+      "props": {
+        "fontSize": 11,
+        "fill": "#ffffff"
+      },
+      "parent": 382
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Pill",
+      "x": 276,
+      "y": 126,
+      "width": 150,
+      "height": 32,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 99
+      },
+      "parent": 332
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PillText",
+      "text": "All Transactions (42)",
+      "x": 12,
+      "y": 8,
+      "props": {
+        "fontSize": 11,
+        "fill": "#ffffff"
+      },
+      "parent": 391
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Pill",
+      "x": 440,
+      "y": 126,
+      "width": 96,
+      "height": 32,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 99
+      },
+      "parent": 332
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PillText",
+      "text": "Income (12)",
+      "x": 12,
+      "y": 8,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 393
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Pill",
+      "x": 540,
+      "y": 126,
+      "width": 96,
+      "height": 32,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 99
+      },
+      "parent": 332
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PillText",
+      "text": "Expenses (28)",
+      "x": 12,
+      "y": 8,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 395
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Pill",
+      "x": 650,
+      "y": 126,
+      "width": 96,
+      "height": 32,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 99
+      },
+      "parent": 332
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PillText",
+      "text": "Transfers (2)",
+      "x": 12,
+      "y": 8,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 397
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TransactionsTable",
+      "x": 276,
+      "y": 174,
+      "width": 1054,
+      "height": 646,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 16
+      },
+      "parent": 332
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TableHeader",
+      "x": 0,
+      "y": 0,
+      "width": 1054,
+      "height": 44,
+      "props": {
+        "fill": "#f8fafc",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 399
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TH_Desc",
+      "text": "DESCRIPTION / MERCHANT",
+      "x": 24,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 400
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TH_Cat",
+      "text": "CATEGORY",
+      "x": 360,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 400
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TH_Acc",
+      "text": "ACCOUNT",
+      "x": 540,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 400
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TH_Date",
+      "text": "DATE & TIME",
+      "x": 720,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 400
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "TH_Amt",
+      "text": "AMOUNT",
+      "x": 920,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 400
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TableRow",
+      "x": 0,
+      "y": 48,
+      "width": 1054,
+      "height": 46,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#f1f5f9",
+        "strokeWeight": 1
+      },
+      "parent": 399
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\uded2",
+      "x": 24,
+      "y": 12,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 406
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Desc",
+      "text": "Apple Store Bandra Kurla",
+      "x": 52,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 406
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CatTag",
+      "x": 360,
+      "y": 10,
+      "width": 100,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 406
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatText",
+      "text": "Electronics",
+      "x": 370,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#475569"
+      },
+      "parent": 406
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Acc",
+      "text": "ICICI Sapphiro",
+      "x": 540,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 406
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "16 Nov 2026, 18:30",
+      "x": 720,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#94a3b8"
+      },
+      "parent": 406
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amt",
+      "text": "-\u20b984,900",
+      "x": 920,
+      "y": 12,
+      "props": {
+        "fontSize": 13,
+        "fill": "#ef4444"
+      },
+      "parent": 406
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TableRow",
+      "x": 0,
+      "y": 96,
+      "width": 1054,
+      "height": 46,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#f1f5f9",
+        "strokeWeight": 1
+      },
+      "parent": 399
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcbc",
+      "x": 24,
+      "y": 12,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 414
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Desc",
+      "text": "Consulting Payout - TechCorp",
+      "x": 52,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 414
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CatTag",
+      "x": 360,
+      "y": 10,
+      "width": 100,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 414
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatText",
+      "text": "Income",
+      "x": 370,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#475569"
+      },
+      "parent": 414
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Acc",
+      "text": "ICICI Wealth",
+      "x": 540,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 414
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "15 Nov 2026, 11:00",
+      "x": 720,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#94a3b8"
+      },
+      "parent": 414
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amt",
+      "text": "+\u20b975,000",
+      "x": 920,
+      "y": 12,
+      "props": {
+        "fontSize": 13,
+        "fill": "#10b981"
+      },
+      "parent": 414
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TableRow",
+      "x": 0,
+      "y": 144,
+      "width": 1054,
+      "height": 46,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#f1f5f9",
+        "strokeWeight": 1
+      },
+      "parent": 399
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\uded2",
+      "x": 24,
+      "y": 12,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 422
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Desc",
+      "text": "Nature's Basket Supermarket",
+      "x": 52,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 422
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CatTag",
+      "x": 360,
+      "y": 10,
+      "width": 100,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 422
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatText",
+      "text": "Groceries",
+      "x": 370,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#475569"
+      },
+      "parent": 422
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Acc",
+      "text": "HDFC Salary",
+      "x": 540,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 422
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "15 Nov 2026, 14:20",
+      "x": 720,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#94a3b8"
+      },
+      "parent": 422
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amt",
+      "text": "-\u20b93,450",
+      "x": 920,
+      "y": 12,
+      "props": {
+        "fontSize": 13,
+        "fill": "#ef4444"
+      },
+      "parent": 422
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TableRow",
+      "x": 0,
+      "y": 192,
+      "width": 1054,
+      "height": 46,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#f1f5f9",
+        "strokeWeight": 1
+      },
+      "parent": 399
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\u26a1",
+      "x": 24,
+      "y": 12,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 430
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Desc",
+      "text": "Tata Power Utility Bill",
+      "x": 52,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 430
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CatTag",
+      "x": 360,
+      "y": 10,
+      "width": 100,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 430
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatText",
+      "text": "Utilities",
+      "x": 370,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#475569"
+      },
+      "parent": 430
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Acc",
+      "text": "HDFC Salary",
+      "x": 540,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 430
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "14 Nov 2026, 09:15",
+      "x": 720,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#94a3b8"
+      },
+      "parent": 430
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amt",
+      "text": "-\u20b92,840",
+      "x": 920,
+      "y": 12,
+      "props": {
+        "fontSize": 13,
+        "fill": "#ef4444"
+      },
+      "parent": 430
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TableRow",
+      "x": 0,
+      "y": 240,
+      "width": 1054,
+      "height": 46,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#f1f5f9",
+        "strokeWeight": 1
+      },
+      "parent": 399
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\u2615",
+      "x": 24,
+      "y": 12,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 438
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Desc",
+      "text": "Third Wave Coffee Roasters",
+      "x": 52,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 438
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CatTag",
+      "x": 360,
+      "y": 10,
+      "width": 100,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 438
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatText",
+      "text": "Dining",
+      "x": 370,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#475569"
+      },
+      "parent": 438
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Acc",
+      "text": "ICICI Wealth",
+      "x": 540,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 438
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "13 Nov 2026, 16:45",
+      "x": 720,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#94a3b8"
+      },
+      "parent": 438
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amt",
+      "text": "-\u20b9420",
+      "x": 920,
+      "y": 12,
+      "props": {
+        "fontSize": 13,
+        "fill": "#ef4444"
+      },
+      "parent": 438
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TableRow",
+      "x": 0,
+      "y": 288,
+      "width": 1054,
+      "height": 46,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#f1f5f9",
+        "strokeWeight": 1
+      },
+      "parent": 399
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\u26fd",
+      "x": 24,
+      "y": 12,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 446
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Desc",
+      "text": "Shell India Fuel Station",
+      "x": 52,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 446
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CatTag",
+      "x": 360,
+      "y": 10,
+      "width": 100,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 446
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatText",
+      "text": "Transport",
+      "x": 370,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#475569"
+      },
+      "parent": 446
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Acc",
+      "text": "HDFC Salary",
+      "x": 540,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 446
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "12 Nov 2026, 20:10",
+      "x": 720,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#94a3b8"
+      },
+      "parent": 446
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amt",
+      "text": "-\u20b92,000",
+      "x": 920,
+      "y": 12,
+      "props": {
+        "fontSize": 13,
+        "fill": "#ef4444"
+      },
+      "parent": 446
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TableRow",
+      "x": 0,
+      "y": 336,
+      "width": 1054,
+      "height": 46,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#f1f5f9",
+        "strokeWeight": 1
+      },
+      "parent": 399
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcc8",
+      "x": 24,
+      "y": 12,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 454
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Desc",
+      "text": "Monthly Mutual Fund SIP",
+      "x": 52,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 454
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CatTag",
+      "x": 360,
+      "y": 10,
+      "width": 100,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 454
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatText",
+      "text": "Investments",
+      "x": 370,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#475569"
+      },
+      "parent": 454
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Acc",
+      "text": "Zerodha",
+      "x": 540,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 454
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "10 Nov 2026, 08:00",
+      "x": 720,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#94a3b8"
+      },
+      "parent": 454
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amt",
+      "text": "-\u20b925,000",
+      "x": 920,
+      "y": 12,
+      "props": {
+        "fontSize": 13,
+        "fill": "#2563eb"
+      },
+      "parent": 454
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TableRow",
+      "x": 0,
+      "y": 384,
+      "width": 1054,
+      "height": 46,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#f1f5f9",
+        "strokeWeight": 1
+      },
+      "parent": 399
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udd01",
+      "x": 24,
+      "y": 12,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 462
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Desc",
+      "text": "Transfer: Salary to Wealth Savings",
+      "x": 52,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 462
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CatTag",
+      "x": 360,
+      "y": 10,
+      "width": 100,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 462
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CatText",
+      "text": "Transfer",
+      "x": 370,
+      "y": 14,
+      "props": {
+        "fontSize": 10,
+        "fill": "#475569"
+      },
+      "parent": 462
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Acc",
+      "text": "HDFC \u2192 ICICI",
+      "x": 540,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 462
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Date",
+      "text": "05 Nov 2026, 12:00",
+      "x": 720,
+      "y": 14,
+      "props": {
+        "fontSize": 11,
+        "fill": "#94a3b8"
+      },
+      "parent": 462
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Amt",
+      "text": "\u20b950,000",
+      "x": 920,
+      "y": 12,
+      "props": {
+        "fontSize": 13,
+        "fill": "#64748b"
+      },
+      "parent": 462
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Screen_05_Documents_Vault",
+      "x": 5520,
+      "y": 0,
+      "width": 1366,
+      "height": 850,
+      "props": {
+        "fill": "#f8fafc"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "WindowBar",
+      "x": 0,
+      "y": 0,
+      "width": 1366,
+      "height": 40,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 470
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "StatusDot",
+      "x": 18,
+      "y": 16,
+      "width": 8,
+      "height": 8,
+      "props": {
+        "fill": "#10b981"
+      },
+      "parent": 471
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "StatusText",
+      "text": "LOCAL ENCRYPTED VAULT \u2022 AES-256-GCM",
+      "x": 34,
+      "y": 13,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 471
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "AppTitle",
+      "text": "FinGrow - Private Money Workspace",
+      "x": 560,
+      "y": 12,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 471
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Btn_Min",
+      "x": 1290,
+      "y": 8,
+      "width": 24,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 471
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Btn_Close",
+      "x": 1324,
+      "y": 8,
+      "width": 24,
+      "height": 24,
+      "props": {
+        "fill": "#fee2e2",
+        "cornerRadius": 4
+      },
+      "parent": 471
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Sidebar",
+      "x": 0,
+      "y": 40,
+      "width": 240,
+      "height": 810,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 470
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LogoBar1",
+      "x": 20,
+      "y": 26,
+      "width": 6,
+      "height": 12,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 2
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LogoBar2",
+      "x": 28,
+      "y": 20,
+      "width": 6,
+      "height": 18,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 2
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LogoBar3",
+      "x": 36,
+      "y": 23,
+      "width": 6,
+      "height": 15,
+      "props": {
+        "fill": "#60a5fa",
+        "cornerRadius": 2
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "BrandTitle",
+      "text": "FinGrow",
+      "x": 48,
+      "y": 18,
+      "props": {
+        "fontSize": 20,
+        "fill": "#0f172a"
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Badge_Pro",
+      "x": 138,
+      "y": 21,
+      "width": 38,
+      "height": 18,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 4
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Badge_Text",
+      "text": "VAULT",
+      "x": 144,
+      "y": 24,
+      "props": {
+        "fontSize": 9,
+        "fill": "#2563eb"
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "UserCard",
+      "x": 16,
+      "y": 60,
+      "width": 208,
+      "height": 52,
+      "props": {
+        "fill": "#f8fafc",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 10
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "Avatar",
+      "x": 10,
+      "y": 9,
+      "width": 34,
+      "height": 34,
+      "props": {
+        "fill": "#3b82f6"
+      },
+      "parent": 484
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Initials",
+      "text": "GH",
+      "x": 20,
+      "y": 18,
+      "props": {
+        "fontSize": 12,
+        "fill": "#ffffff"
+      },
+      "parent": 484
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "UserName",
+      "text": "Guhanavish",
+      "x": 52,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 484
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "WorkspaceName",
+      "text": "Personal Workspace",
+      "x": 52,
+      "y": 27,
+      "props": {
+        "fontSize": 10,
+        "fill": "#64748b"
+      },
+      "parent": 484
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Chevron",
+      "text": "\u25bc",
+      "x": 188,
+      "y": 20,
+      "props": {
+        "fontSize": 8,
+        "fill": "#94a3b8"
+      },
+      "parent": 484
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Overview",
+      "x": 14,
+      "y": 124,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcca",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 490
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Overview",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 490
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Money",
+      "x": 14,
+      "y": 168,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcb3",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 493
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Money",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 493
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "CountBadge",
+      "x": 175,
+      "y": 10,
+      "width": 24,
+      "height": 18,
+      "props": {
+        "fill": "#e2e8f0",
+        "cornerRadius": 99
+      },
+      "parent": 493
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "CountText",
+      "text": "42",
+      "x": 180,
+      "y": 13,
+      "props": {
+        "fontSize": 9,
+        "fill": "#475569"
+      },
+      "parent": 493
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Cards & Bills",
+      "x": 14,
+      "y": 212,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83c\udff7\ufe0f",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 498
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Cards & Bills",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 498
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Grow",
+      "x": 14,
+      "y": 256,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcc8",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 501
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Grow",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 501
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Documents",
+      "x": 14,
+      "y": 300,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\ud83d\udcc1",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#2563eb"
+      },
+      "parent": 504
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Documents",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#2563eb"
+      },
+      "parent": 504
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "NavItem_Insights",
+      "x": 14,
+      "y": 344,
+      "width": 212,
+      "height": 38,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Icon",
+      "text": "\u2728",
+      "x": 12,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 507
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Label",
+      "text": "Insights",
+      "x": 36,
+      "y": 11,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 507
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "LocalBadge",
+      "x": 165,
+      "y": 10,
+      "width": 34,
+      "height": 18,
+      "props": {
+        "fill": "#dbeafe",
+        "cornerRadius": 4
+      },
+      "parent": 507
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LocalText",
+      "text": "LOCAL",
+      "x": 169,
+      "y": 13,
+      "props": {
+        "fontSize": 8,
+        "fill": "#1d4ed8"
+      },
+      "parent": 507
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "Divider",
+      "x": 16,
+      "y": 710,
+      "width": 208,
+      "height": 1,
+      "props": {
+        "fill": "#e2e8f0"
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Btn_Settings",
+      "x": 14,
+      "y": 720,
+      "width": 212,
+      "height": 36,
+      "props": {
+        "fill": "#ffffff",
+        "cornerRadius": 8
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "SetIcon",
+      "text": "\u2699\ufe0f",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 513
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "SetText",
+      "text": "Settings",
+      "x": 36,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#475569"
+      },
+      "parent": 513
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Btn_Lock",
+      "x": 14,
+      "y": 760,
+      "width": 212,
+      "height": 36,
+      "props": {
+        "fill": "#fef2f2",
+        "stroke": "#fecaca",
+        "strokeWeight": 1,
+        "cornerRadius": 8
+      },
+      "parent": 477
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LockIcon",
+      "text": "\ud83d\udd12",
+      "x": 12,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#0f172a"
+      },
+      "parent": 516
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LockText",
+      "text": "Lock Workspace",
+      "x": 36,
+      "y": 10,
+      "props": {
+        "fontSize": 12,
+        "fill": "#dc2626"
+      },
+      "parent": 516
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "LockKey",
+      "text": "Alt+L",
+      "x": 172,
+      "y": 12,
+      "props": {
+        "fontSize": 9,
+        "fill": "#ef4444"
+      },
+      "parent": 516
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "TopbarArea5",
+      "x": 240,
+      "y": 40,
+      "width": 1126,
+      "height": 68,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1
+      },
+      "parent": 470
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "Eyebrow5",
+      "text": "ENCRYPTED STORAGE",
+      "x": 36,
+      "y": 16,
+      "props": {
+        "fontSize": 10,
+        "fill": "#2563eb"
+      },
+      "parent": 520
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PageTitle5",
+      "text": "Private Financial Documents",
+      "x": 36,
+      "y": 32,
+      "props": {
+        "fontSize": 20,
+        "fill": "#0f172a"
+      },
+      "parent": 520
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "UploadDropzone",
+      "x": 276,
+      "y": 126,
+      "width": 1054,
+      "height": 110,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#93c5fd",
+        "strokeWeight": 2,
+        "cornerRadius": 16
+      },
+      "parent": 470
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DropIcon",
+      "text": "\u2601\ufe0f",
+      "x": 500,
+      "y": 20,
+      "props": {
+        "fontSize": 24,
+        "fill": "#0f172a"
+      },
+      "parent": 523
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DropTitle",
+      "text": "Drop tax files, bank statements, or policies here to encrypt",
+      "x": 370,
+      "y": 52,
+      "props": {
+        "fontSize": 13,
+        "fill": "#1d4ed8"
+      },
+      "parent": 523
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DropSubtitle",
+      "text": "Files are AES-256-GCM encrypted in memory before saving to IndexedDB \u2022 Max 10 MB",
+      "x": 320,
+      "y": 74,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 523
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "DocPill",
+      "x": 276,
+      "y": 252,
+      "width": 80,
+      "height": 32,
+      "props": {
+        "fill": "#2563eb",
+        "cornerRadius": 99
+      },
+      "parent": 470
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PillText",
+      "text": "All (12)",
+      "x": 12,
+      "y": 8,
+      "props": {
+        "fontSize": 11,
+        "fill": "#ffffff"
+      },
+      "parent": 527
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "DocPill",
+      "x": 370,
+      "y": 252,
+      "width": 110,
+      "height": 32,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 99
+      },
+      "parent": 470
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PillText",
+      "text": "Tax Returns (3)",
+      "x": 12,
+      "y": 8,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 529
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "DocPill",
+      "x": 500,
+      "y": 252,
+      "width": 110,
+      "height": 32,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 99
+      },
+      "parent": 470
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PillText",
+      "text": "Insurance Policies (4)",
+      "x": 12,
+      "y": 8,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 531
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "DocPill",
+      "x": 670,
+      "y": 252,
+      "width": 110,
+      "height": 32,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 99
+      },
+      "parent": 470
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PillText",
+      "text": "Statements (5)",
+      "x": 12,
+      "y": 8,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 533
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "DocCard",
+      "x": 276,
+      "y": 300,
+      "width": 1054,
+      "height": 82,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 14
+      },
+      "parent": 470
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocIcon",
+      "text": "\ud83d\udcc4",
+      "x": 24,
+      "y": 26,
+      "props": {
+        "fontSize": 24,
+        "fill": "#0f172a"
+      },
+      "parent": 535
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocName",
+      "text": "ITR-V_Acknowledgement_AY2026.pdf",
+      "x": 70,
+      "y": 20,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 535
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocMeta",
+      "text": "2.4 MB \u2022 PDF Document",
+      "x": 70,
+      "y": 44,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 535
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "DocTag",
+      "x": 480,
+      "y": 28,
+      "width": 120,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 535
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocTagText",
+      "text": "Tax Returns",
+      "x": 492,
+      "y": 32,
+      "props": {
+        "fontSize": 10,
+        "fill": "#475569"
+      },
+      "parent": 535
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocStatus",
+      "text": "Encrypted 15 Oct 2026",
+      "x": 660,
+      "y": 32,
+      "props": {
+        "fontSize": 11,
+        "fill": "#10b981"
+      },
+      "parent": 535
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnPreview",
+      "x": 880,
+      "y": 24,
+      "width": 76,
+      "height": 34,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#cbd5e1",
+        "strokeWeight": 1,
+        "cornerRadius": 6
+      },
+      "parent": 535
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PrevText",
+      "text": "Preview",
+      "x": 894,
+      "y": 32,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 535
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnDownload",
+      "x": 966,
+      "y": 24,
+      "width": 72,
+      "height": 34,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 6
+      },
+      "parent": 535
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DownText",
+      "text": "Download",
+      "x": 976,
+      "y": 32,
+      "props": {
+        "fontSize": 11,
+        "fill": "#2563eb"
+      },
+      "parent": 535
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "DocCard",
+      "x": 276,
+      "y": 396,
+      "width": 1054,
+      "height": 82,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 14
+      },
+      "parent": 470
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocIcon",
+      "text": "\ud83d\udee1\ufe0f",
+      "x": 24,
+      "y": 26,
+      "props": {
+        "fontSize": 24,
+        "fill": "#0f172a"
+      },
+      "parent": 546
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocName",
+      "text": "HDFC_Life_Sanchay_Policy_Doc.pdf",
+      "x": 70,
+      "y": 20,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 546
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocMeta",
+      "text": "4.1 MB \u2022 PDF Document",
+      "x": 70,
+      "y": 44,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 546
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "DocTag",
+      "x": 480,
+      "y": 28,
+      "width": 120,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 546
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocTagText",
+      "text": "Insurance",
+      "x": 492,
+      "y": 32,
+      "props": {
+        "fontSize": 10,
+        "fill": "#475569"
+      },
+      "parent": 546
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocStatus",
+      "text": "Renewal: 15 Dec 2026",
+      "x": 660,
+      "y": 32,
+      "props": {
+        "fontSize": 11,
+        "fill": "#10b981"
+      },
+      "parent": 546
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnPreview",
+      "x": 880,
+      "y": 24,
+      "width": 76,
+      "height": 34,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#cbd5e1",
+        "strokeWeight": 1,
+        "cornerRadius": 6
+      },
+      "parent": 546
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PrevText",
+      "text": "Preview",
+      "x": 894,
+      "y": 32,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 546
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnDownload",
+      "x": 966,
+      "y": 24,
+      "width": 72,
+      "height": 34,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 6
+      },
+      "parent": 546
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DownText",
+      "text": "Download",
+      "x": 976,
+      "y": 32,
+      "props": {
+        "fontSize": 11,
+        "fill": "#2563eb"
+      },
+      "parent": 546
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "DocCard",
+      "x": 276,
+      "y": 492,
+      "width": 1054,
+      "height": 82,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 14
+      },
+      "parent": 470
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocIcon",
+      "text": "\ud83c\udfe6",
+      "x": 24,
+      "y": 26,
+      "props": {
+        "fontSize": 24,
+        "fill": "#0f172a"
+      },
+      "parent": 557
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocName",
+      "text": "ICICI_Wealth_Annual_Statement_2026.pdf",
+      "x": 70,
+      "y": 20,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 557
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocMeta",
+      "text": "3.2 MB \u2022 PDF Document",
+      "x": 70,
+      "y": 44,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 557
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "DocTag",
+      "x": 480,
+      "y": 28,
+      "width": 120,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 557
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocTagText",
+      "text": "Statements",
+      "x": 492,
+      "y": 32,
+      "props": {
+        "fontSize": 10,
+        "fill": "#475569"
+      },
+      "parent": 557
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocStatus",
+      "text": "Uploaded 02 Nov 2026",
+      "x": 660,
+      "y": 32,
+      "props": {
+        "fontSize": 11,
+        "fill": "#10b981"
+      },
+      "parent": 557
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnPreview",
+      "x": 880,
+      "y": 24,
+      "width": 76,
+      "height": 34,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#cbd5e1",
+        "strokeWeight": 1,
+        "cornerRadius": 6
+      },
+      "parent": 557
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PrevText",
+      "text": "Preview",
+      "x": 894,
+      "y": 32,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 557
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnDownload",
+      "x": 966,
+      "y": 24,
+      "width": 72,
+      "height": 34,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 6
+      },
+      "parent": 557
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DownText",
+      "text": "Download",
+      "x": 976,
+      "y": 32,
+      "props": {
+        "fontSize": 11,
+        "fill": "#2563eb"
+      },
+      "parent": 557
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "DocCard",
+      "x": 276,
+      "y": 588,
+      "width": 1054,
+      "height": 82,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#e2e8f0",
+        "strokeWeight": 1,
+        "cornerRadius": 14
+      },
+      "parent": 470
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocIcon",
+      "text": "\ud83c\udd94",
+      "x": 24,
+      "y": 26,
+      "props": {
+        "fontSize": 24,
+        "fill": "#0f172a"
+      },
+      "parent": 568
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocName",
+      "text": "Aadhaar_Masked_Digital_Copy.pdf",
+      "x": 70,
+      "y": 20,
+      "props": {
+        "fontSize": 14,
+        "fill": "#0f172a"
+      },
+      "parent": 568
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocMeta",
+      "text": "1.1 MB \u2022 PDF Document",
+      "x": 70,
+      "y": 44,
+      "props": {
+        "fontSize": 11,
+        "fill": "#64748b"
+      },
+      "parent": 568
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "DocTag",
+      "x": 480,
+      "y": 28,
+      "width": 120,
+      "height": 24,
+      "props": {
+        "fill": "#f1f5f9",
+        "cornerRadius": 4
+      },
+      "parent": 568
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocTagText",
+      "text": "Identity",
+      "x": 492,
+      "y": 32,
+      "props": {
+        "fontSize": 10,
+        "fill": "#475569"
+      },
+      "parent": 568
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DocStatus",
+      "text": "Verified Secure",
+      "x": 660,
+      "y": 32,
+      "props": {
+        "fontSize": 11,
+        "fill": "#10b981"
+      },
+      "parent": 568
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnPreview",
+      "x": 880,
+      "y": 24,
+      "width": 76,
+      "height": 34,
+      "props": {
+        "fill": "#ffffff",
+        "stroke": "#cbd5e1",
+        "strokeWeight": 1,
+        "cornerRadius": 6
+      },
+      "parent": 568
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "PrevText",
+      "text": "Preview",
+      "x": 894,
+      "y": 32,
+      "props": {
+        "fontSize": 11,
+        "fill": "#475569"
+      },
+      "parent": 568
+    }
+  },
+  {
+    "command": "shape.rectangle",
+    "params": {
+      "name": "BtnDownload",
+      "x": 966,
+      "y": 24,
+      "width": 72,
+      "height": 34,
+      "props": {
+        "fill": "#eff6ff",
+        "stroke": "#bfdbfe",
+        "strokeWeight": 1,
+        "cornerRadius": 6
+      },
+      "parent": 568
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "name": "DownText",
+      "text": "Download",
+      "x": 976,
+      "y": 32,
+      "props": {
+        "fontSize": 11,
+        "fill": "#2563eb"
+      },
+      "parent": 568
+    }
+  }
+]

@@ -1,0 +1,78 @@
+name: fingrow
+description: "A new Flutter project."
+
+
+publish_to: 'none'
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.1.4
+  drift: ^2.35.4
+  sqlite3: ^3.9.1
+  path_provider: ^2.1.6
+  path: ^1.9.1
+  flutter_secure_storage: ^11.2.0
+  local_auth: ^3.0.2
+  cryptography: ^2.9.0
+  dio: ^5.11.1
+  fl_chart: ^1.3.1
+  intl: ^0.20.3
+  uuid: ^4.6.0
+  shared_preferences: ^2.5.6
+  image_picker: ^1.2.4
+  flutter_local_notifications: ^23.0.2
+  speech_to_text: ^7.5.0
+  camera: ^0.12.2
+  google_mlkit_text_recognition: ^1.0.3
+  google_fonts: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.35.3
+  build_runner: ^2.17.1
+  path_provider_platform_interface: ^2.1.3
+  plugin_platform_interface: ^2.1.8
+
+
+hooks:
+  user_defines:
+    sqlite3:
+      source: sqlite3mc
+
+
+flutter:
+
+
+  uses-material-design: true
+
+  assets:
+    - assets/brand/wealth_ribbon.png
+    - assets/brand/github_mark.png
+    - assets/brand/thrytes_logo.png
+    - assets/brand/fingrow_logo.png
+    - assets/images/portfolio-art-steady.webp
+    - assets/images/portfolio-art-strong.webp
+    - assets/images/portfolio-art-under-pressure.webp
+    - assets/fonts/
+
+  fonts:
+    - family: Geist
+      fonts:
+        - asset: assets/fonts/Geist-Regular.ttf
+

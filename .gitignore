@@ -1,0 +1,34 @@
+# Compiled distribution binaries (keep in Google Drive, not GitHub)
+*.exe
+*.apk
+*.aab
+*.msi
+
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+android/local.properties
+key.properties
+*.keystore
+*.jks
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.fgvault
+
+# Dependencies & build outputs
+node_modules/
+.next/
+out/
+dist/
+coverage/
+src-tauri/target/
+mobile/build/
+.dart_tool/
+android/.gradle/
+.vercel/
+backend/data/
+.run/
+tsconfig.tsbuildinfo
